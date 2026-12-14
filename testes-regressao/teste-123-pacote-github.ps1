@@ -35,9 +35,9 @@ $bib = Join-Path $casa 'Desktop\Editor\Biblioteca de Arquivos.md'
 if ((Test-Path -LiteralPath $bib) -and ([IO.File]::ReadAllText($bib, $utf8) -match '[A-Za-z]:\\Users\\[^\\`]+\\Desktop\\Arquivos')) { $falhas += 'Biblioteca de Arquivos.md tem o caminho de um PC (C:\Users\<nome>\Desktop\Arquivos)' }
 
 # Arquivos da raiz do pacote e scripts em ASCII, sem erro de sintaxe
-foreach ($r in @('LEIA-ME.md', 'PRIMEIRA VEZ.md', 'exportar.ps1', 'instalar.ps1', '.gitignore', '.gitattributes', '.pacote-editor')) {
+foreach ($r in @('LEIA-ME.md', 'PRIMEIRA VEZ.md', 'exportar.ps1', 'instalar.ps1', 'enviar.ps1', '.gitignore', '.gitattributes', '.pacote-editor')) {
   if (-not (Test-Path -LiteralPath (Join-Path $Pacote $r))) { $falhas += "falta na raiz do pacote: $r" } }
-foreach ($s in @('exportar.ps1', 'instalar.ps1')) {
+foreach ($s in @('exportar.ps1', 'instalar.ps1', 'enviar.ps1')) {
   $f = Join-Path $Pacote $s; if (-not (Test-Path -LiteralPath $f)) { continue }
   if (@([IO.File]::ReadAllBytes($f) | Where-Object { $_ -gt 127 }).Count) { $falhas += "$s tem acento (o PowerShell 5.1 le errado): use [char]" }
   $err = $null; [void][System.Management.Automation.Language.Parser]::ParseFile($f, [ref]$null, [ref]$err)

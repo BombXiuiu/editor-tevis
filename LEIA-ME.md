@@ -60,6 +60,8 @@ LocalSend). A lista do que deve ter nela está em `biblioteca\Arquivos - lista.t
 
 ## Como atualizar o pacote (no PC que edita)
 
-1. `powershell -NoProfile -ExecutionPolicy Bypass -File exportar.ps1` copia tudo de novo para esta pasta e confere
-   que nada proibido entrou.
-2. Mande para o GitHub (cada editor no seu galho: `editor2`, `editor1`).
+1. `powershell -NoProfile -ExecutionPolicy Bypass -File enviar.ps1`, num terminal que aparece na tela. Ele monta o
+   pacote de novo (`exportar.ps1`, que confere que nada proibido entrou), roda todos os testes e manda para o GitHub
+   no galho deste editor (`editor2`, `editor1`). Se algo der errado, ele para e não envia nada.
+2. Versão nova do cérebro ganha a marca `editor-X.Y`. O lançamento no site se chama **"Editor X.Y"** (o primeiro foi o
+   "Editor 3.0", em 13/12/2026).

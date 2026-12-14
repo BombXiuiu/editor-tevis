@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 1757471b-69cf-4058-bbcf-4a3d3a556ecb
-  modified: 2026-12-14T00:14:52.112Z
+  modified: 2026-12-14T00:34:31.688Z
 ---
 
 O editor 2 quer o sistema todo guardado num repositório **privado** do GitHub (pedido em 13/12/2026; ele fez login no
@@ -13,8 +13,13 @@ GitHub nesse dia). Ele quer que o pacote leve **o Claude inteiro** ("sua essênc
 rodar igual; os programas não vão (cada PC instala).
 **Montado em 13/12:** pasta `Desktop\Pacote GitHub`. O `exportar.ps1` de lá copia tudo e confere o proibido (teste-123).
 O `instalar.ps1` ainda **não foi testado num PC novo**: ele pediu para testar depois. Git portátil em `Tools\git`
-(`Tools\git\cmd\git.exe`, não instala nada no Windows). **Falta, com o ok dele:** conferir a lista do que vai, criar o
-repositório privado, escolher o nome do autor dos envios e fazer o 1º envio (o login no GitHub ele faz no navegador).
+(`Tools\git\cmd\git.exe`, não instala nada no Windows).
+**1º envio em 13/12/2026, com o ok dele:** repositório privado `editor-tevis` na conta GitHub dele, galho `editor2`,
+autor "Editor 2 (Tevis)" com e-mail falso de propósito (nunca o dele). Ele pediu que o lançamento se chame
+**"Editor 3.0"** (marca `editor-3.0`); próximas versões: "Editor X.Y" / `editor-X.Y`.
+**Próximos envios:** `enviar.ps1` do pacote (monta, roda os testes, grava e envia), sempre pelo Terminal do app
+(`run_in_terminal`): rodando escondido, a janela de login do GitHub não aparece e o envio trava. O login ficou guardado
+no Windows. O lançamento no site eu crio pelo navegador do app (ele está conectado lá).
 
 Vai em **todo** envio:
 - cérebro (`Desktop\Editor`), skills `longo-*`, testes, memória e `.claude\CLAUDE.md` (na pasta `claude\` do pacote,
