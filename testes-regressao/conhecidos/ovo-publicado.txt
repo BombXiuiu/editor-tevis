@@ -1,0 +1,12 @@
+# Pontos conhecidos do video "roube um ovo bosses sumiram", que ja esta NO AR (publicado em 2026-12-11).
+# Nao da mais para corrigir: os testes que conferem o projeto real ignoram SO estes. Qualquer ponto novo ainda falha.
+# Formato: teste | sequencia | trecho (texto que aparece na linha do checador)
+011 | TIME LINE (trilha) | A4 em 242.78 s
+011 | TIME LINE (trilha) | A4 em 242.80 s
+024 | TIME LINE (teste presets) | V3 em 2:26.00-2:29.17
+024 | TIME LINE (teste presets) | V3 em 2:47.73-2:48.48
+024 | TIME LINE (teste presets) | V3 em 10:18.90-10:24.75
+024 | TIME LINE (teste presets) | V3 em 10:24.75-10:31.22
+024 | TIME LINE (trilha) | V3 em 2:25.98-2:29.15
+024 | TIME LINE (trilha) | V3 em 10:52.15-10:58.00
+024 | TIME LINE (trilha) | V3 em 10:58.00-11:04.47

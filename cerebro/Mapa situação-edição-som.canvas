@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"17713e5ae4f94908","type":"text","x":0,"y":-260,"width":1180,"height":200,"text":"# Mapa: situação → edição → som\nGerado de [[Situações]] por `_ferramentas\\canvas_cerebro.py`. Não edite aqui: mude a nota da situação e gere de novo.\n🟩 ativa (já tem caso aprovado) · 🟨 proposta (ainda sem caso)","color":"6"},
+		{"id":"dcbba6b03480fecf","type":"text","x":0,"y":0,"width":340,"height":220,"text":"## [[Ele cai ou erra e olha pra câmera]]\n**ativa** · 2 caso(s)\nGatilhos: \"caí\", \"cai na lava\", \"caí todos\"","color":"4"},
+		{"id":"f43a331028184b18","type":"text","x":420,"y":0,"width":480,"height":220,"text":"### Edição\nSequência, **variando** (dois momentos iguais seguidos = edições diferentes): 1. 1ª vez: só um **SFX seco de cartoon** (Cartoon Bonk), tombo inteiro + reação. 2. 2ª vez seguida: **zoom na cara** (webcam em tela cheia) + green screen/overlay/preset de humor."},
+		{"id":"750a2d55d2f7a392","type":"text","x":980,"y":0,"width":200,"height":220,"text":"### Sons\nCartoon Bonk, Triste Trompete"},
+		{"id":"57ad756477508591","type":"text","x":0,"y":280,"width":340,"height":220,"text":"## [[Ele cita um elemento do jogo]]\n**ativa** · 2 caso(s)\nGatilhos: \"uma galinha\", \"essa pá\", \"esse cristal\", \"o baú\", \"um baú\", \"esse portal\"","color":"4"},
+		{"id":"ae0303566bc83046","type":"text","x":420,"y":280,"width":480,"height":220,"text":"### Edição\nWebcam sai + **zoom suave no elemento**: já sem HUD (~140%), cresce devagar até ~157 do começo ao fim do trecho, com o elemento no meio da tela e o enquadramento ajustado pela composição. Ver [[Zooms]] (editor 2, 12-12 Tevis 1:16). - Superado: \"começa do meio (~54%), rápido até 0,37 s\" — ele achou bruto (12-12 Tevis 1:16)."},
+		{"id":"eeb4db479127d8cc","type":"text","x":980,"y":280,"width":200,"height":220,"text":"### Sons\n(nenhum)"},
+		{"id":"8fa94274c3a64441","type":"text","x":0,"y":560,"width":340,"height":220,"text":"## [[Ele percebe algo estranho]]\n**ativa** · 1 caso(s)\nGatilhos: \"que isso\", \"peraí\", \"espera aí\", \"vermelho\"","color":"4"},
+		{"id":"6d84b4e6df3ef196","type":"text","x":420,"y":560,"width":480,"height":220,"text":"### Edição\n**Zoom de destaque** com a webcam visível: aproxima o elemento perto do centro, fora da câmera, ease in/out (~1,6 s, ~145 → ~157, já sem HUD). Ver [[Zooms]]. Se em seguida ele nomeia o elemento, vem [[Ele cita um elemento do jogo]]."},
+		{"id":"721e54ee25d1191c","type":"text","x":980,"y":560,"width":200,"height":220,"text":"### Sons\n(nenhum)"},
+		{"id":"7526f9586b7c19ef","type":"text","x":0,"y":840,"width":340,"height":220,"text":"## [[NPC fala com ele (legenda na tela)]]\n**ativa** · 3 caso(s)\nGatilhos: \"falar com\", \"eu sei como\", \"que eu consegui\"","color":"4"},
+		{"id":"5da76cf877e4ac38","type":"text","x":420,"y":840,"width":480,"height":220,"text":"### Edição\n1. **Zoom na legenda**: âncora na legenda (y ≈ 0,86), começa em ~145% e aproxima devagar; o NPC que fala continua aparecendo; **sem HUD** nas laterais. Zoom de corte a corte. Ver [[Zooms]] (revisão 2). 2. Enquanto ele **lê**, o zoom fica e a webcam fica escondida. 3. Quando ele **para de ler e reage** (comemora, se espanta, comenta), a **webcam volta no canto** entrando pela esquerda com swoosh (01/02/03 variando).…"},
+		{"id":"dc9772bd8d0b44b2","type":"text","x":980,"y":840,"width":200,"height":220,"text":"### Sons\nSwoosh 01, Swoosh 02, Swoosh 03"},
+		{"id":"132e2dcaa88fed3e","type":"text","x":0,"y":1120,"width":340,"height":220,"text":"## [[Secundário morre, principal ri]]\n**proposta** · 0 caso(s)\nGatilhos: \"morreu\", \"kkk\"","color":"3"},
+		{"id":"7cca4c52b41758e9","type":"text","x":420,"y":1120,"width":480,"height":220,"text":"### Edição\nA definir (família humor: presets e SFX de COMÉDIA). Foco: primeiro no secundário (quem é refém), depois na reação do principal."},
+		{"id":"7dcaec6d4ef8b063","type":"text","x":980,"y":1120,"width":200,"height":220,"text":"### Sons\n(nenhum)"}
+	],
+	"edges":[
+		{"id":"004d9812e262b2e7","fromNode":"dcbba6b03480fecf","fromSide":"right","toNode":"f43a331028184b18","toSide":"left","toEnd":"arrow"},
+		{"id":"7eb39d20d1193056","fromNode":"f43a331028184b18","fromSide":"right","toNode":"750a2d55d2f7a392","toSide":"left","toEnd":"arrow"},
+		{"id":"46f614789742269c","fromNode":"57ad756477508591","fromSide":"right","toNode":"ae0303566bc83046","toSide":"left","toEnd":"arrow"},
+		{"id":"6879c959a2bedf02","fromNode":"ae0303566bc83046","fromSide":"right","toNode":"eeb4db479127d8cc","toSide":"left","toEnd":"arrow"},
+		{"id":"8bcb988dd1f555bf","fromNode":"8fa94274c3a64441","fromSide":"right","toNode":"6d84b4e6df3ef196","toSide":"left","toEnd":"arrow"},
+		{"id":"93ab7d64f4c97e7f","fromNode":"6d84b4e6df3ef196","fromSide":"right","toNode":"721e54ee25d1191c","toSide":"left","toEnd":"arrow"},
+		{"id":"7f2b52c8bf3813d3","fromNode":"7526f9586b7c19ef","fromSide":"right","toNode":"5da76cf877e4ac38","toSide":"left","toEnd":"arrow"},
+		{"id":"aa10eaded8e755e9","fromNode":"5da76cf877e4ac38","fromSide":"right","toNode":"dc9772bd8d0b44b2","toSide":"left","toEnd":"arrow"},
+		{"id":"7289a19246708cd5","fromNode":"132e2dcaa88fed3e","fromSide":"right","toNode":"7cca4c52b41758e9","toSide":"left","toEnd":"arrow"},
+		{"id":"124a94c84a058130","fromNode":"7cca4c52b41758e9","fromSide":"right","toNode":"7dcaec6d4ef8b063","toSide":"left","toEnd":"arrow"}
+	]
+}

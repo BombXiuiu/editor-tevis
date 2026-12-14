@@ -1,0 +1,4 @@
+# exemplo
+011 | TIME LINE (trilha) | A4 em 242.78 s
+024 | TIME LINE (trilha) | V3 em 2:25.98-2:29.15
+024 | TIME LINE (trilha) | V3 em 10:52.15-10:58.00

@@ -1,0 +1,33 @@
+EXEMPLOS do vídeo modelo "12-12 Tevis" (montagem)
+
+O que é "12-12": é o NOME do projeto do vídeo. Ele foi criado no dia 12/12/2026. As 3 etapas foram aprovadas
+pelo editor 2 em 13/12/2026, e esse vídeo virou a régua dos próximos (ver o Protocolo do cérebro).
+Estes são os scripts que o Claude usou na montagem dele. Ficam aqui como exemplo pronto para copiar e adaptar.
+
+Como rodar
+- Python (.py): os arquivos de entrada ficam numa pasta de trabalho do vídeo, dada pela variável PASTA_TRABALHO
+  (sem ela, vale a pasta atual). Exemplo:
+    $env:PASTA_TRABALHO = "<pasta de trabalho>"; python -I plano_zooms5.py
+- ExtendScript (.jsx): rodam no Premiere pelo MCP (execute_extendscript). A pasta Arquivos vem do %USERPROFILE%.
+- Tempos, faixas e nomes de sequência são do 12-12. Leia o script antes e troque o que for do vídeo.
+- Os arquivos de entrada do 12-12 NÃO estão guardados (ficavam na pasta temporária do Claude).
+- Conferido em 13/12/2026: rodando de uma pasta nova, plano_zooms5.py gerou o mesmo plano do 12-12, byte a byte.
+
+Zooms (subetapa 2.1)
+- plano_zooms5.py: plano dos zooms (versão aprovada). Entradas: keep_v6.txt, a1.srt, falas_tl.txt.
+  Saída: plano_zooms5.js e plano_zooms5.txt. Usa plano_zooms3.py, que usa plano_zooms2.py (os dois ficam nesta pasta).
+- aplicar_zooms5.jsx: aplica o plano no Premiere.
+- cenas.py: os cortes da decupagem (onde cada zoom pode começar e terminar).
+
+Efeitos (subetapa 2.2)
+- aplicar_presets2.jsx (+ p2_head.jsx e p2_body.jsx): presets copiados do molde.
+- empurrar.jsx: abre espaço na timeline para a transição da propaganda.
+- molde13.jsx / molde14.jsx: ler e gravar presets no _MOLDE (readParams13 lê shake_params.txt; esse arquivo guarda
+  o caminho do green screen com o nome de usuário do PC do editor 2).
+- rev2.jsx: correções da revisão 2 (impacto 80->0, shake sem borda, flash com fade, impactos novos).
+- voz_ganho.py: volume da voz trecho por trecho.
+- sfx_ref.py + sfx_ganho.py: SFX na altura do vídeo do ovo. sfx_ref.py lê as mídias do ovo na pasta PASTA_OVO
+  (padrão: Downloads\Copied_roube um ovo bosses sumiram).
+- lvdiff.py <pasta>: compara os volumes do Claude (<pasta>\ref_roube\novo2_audio.csv) com os do editor
+  (<pasta>\lv_user.csv).
+- mix_chk2.py: picos da mistura (voz + SFX + música).

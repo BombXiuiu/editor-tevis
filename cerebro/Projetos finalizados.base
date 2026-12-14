@@ -1,0 +1,23 @@
+filters:
+  and:
+    - not:
+        - 'file.inFolder("_modelos")'
+    - 'tipo == "projeto"'
+properties:
+  note.aprovado:
+    displayName: Aprovado em
+  note.aprovado_por:
+    displayName: Aprovado por
+  note.modelo:
+    displayName: "Vídeo modelo"
+views:
+  - type: table
+    name: "Projetos"
+    order:
+      - file.name
+      - aprovado
+      - aprovado_por
+      - modelo
+    sort:
+      - property: aprovado
+        direction: DESC

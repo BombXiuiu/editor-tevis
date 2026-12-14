@@ -1,0 +1,20 @@
+EXEMPLOS do vídeo modelo "12-12 Tevis" (trilha)
+
+O que é "12-12": é o NOME do projeto do vídeo. Ele foi criado no dia 12/12/2026. As 3 etapas foram aprovadas
+pelo editor 2 em 13/12/2026, e esse vídeo virou a régua dos próximos (ver o Protocolo do cérebro).
+Estes são os scripts que o Claude usou na trilha dele. Ficam aqui como exemplo pronto para copiar e adaptar.
+
+Como rodar
+- Os arquivos de entrada ficam numa pasta de trabalho do vídeo, dada pela variável PASTA_TRABALHO (sem ela, vale a
+  pasta atual). Exemplo:
+    $env:PASTA_TRABALHO = "<pasta de trabalho>"; python -I trilha_txt.py
+- Tempos, músicas e nomes de sequência são do 12-12. Leia o script antes e troque o que for do vídeo.
+- Os arquivos de entrada do 12-12 NÃO estão guardados (ficavam na pasta temporária do Claude).
+- Conferido em 13/12/2026: rodando de uma pasta nova, trilha_txt.py gerou o mesmo trilha.txt do 12-12, byte a byte.
+
+O que cada um faz
+- blocos.py: a transcrição em blocos de 15 s, para o mapa de mood.
+- ..\exemplo_plano_trilha_12-12.py: o plano da trilha (entradas: dump_rev2.txt, plano_trilha.csv, preset.json).
+- trilha_txt.py: o CSV do plano (plano_trilha.csv) vira trilha.txt.
+- ..\colocar_trilha.jsx: coloca a trilha no Premiere.
+- mix_chk2.py <csv do áudio> <voz.wav> [mus]: picos da mistura.

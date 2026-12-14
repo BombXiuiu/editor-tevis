@@ -1,0 +1,117 @@
+{
+ "sequencia": "TIME LINE (final 13-12)",
+ "ini": 71.0,
+ "fim": 864.9833333333333,
+ "mediana": {
+  "zoom": 6,
+  "preset": 5,
+  "sfx": 6,
+  "musica": 4
+ },
+ "media": {
+  "zoom": 7.78,
+  "preset": 4.08,
+  "sfx": 5.89,
+  "musica": 3.48
+ },
+ "minutos": {
+  "1": {
+   "zoom": 15,
+   "preset": 5,
+   "sfx": 11,
+   "musica": 4,
+   "_seg": 49.0
+  },
+  "2": {
+   "zoom": 12,
+   "preset": 7,
+   "sfx": 11,
+   "musica": 5,
+   "_seg": 60
+  },
+  "3": {
+   "zoom": 6,
+   "preset": 4,
+   "sfx": 7,
+   "musica": 4,
+   "_seg": 60
+  },
+  "4": {
+   "zoom": 6,
+   "preset": 6,
+   "sfx": 7,
+   "musica": 4,
+   "_seg": 60
+  },
+  "5": {
+   "zoom": 1,
+   "preset": 5,
+   "sfx": 7,
+   "musica": 2,
+   "_seg": 60
+  },
+  "6": {
+   "zoom": 11,
+   "preset": 5,
+   "sfx": 6,
+   "musica": 4,
+   "_seg": 60
+  },
+  "7": {
+   "zoom": 7,
+   "preset": 0,
+   "sfx": 1,
+   "musica": 3,
+   "_seg": 60
+  },
+  "8": {
+   "zoom": 4,
+   "preset": 5,
+   "sfx": 6,
+   "musica": 3,
+   "_seg": 60
+  },
+  "9": {
+   "zoom": 4,
+   "preset": 5,
+   "sfx": 5,
+   "musica": 1,
+   "_seg": 60
+  },
+  "10": {
+   "zoom": 6,
+   "preset": 2,
+   "sfx": 3,
+   "musica": 6,
+   "_seg": 60
+  },
+  "11": {
+   "zoom": 2,
+   "preset": 4,
+   "sfx": 6,
+   "musica": 4,
+   "_seg": 60
+  },
+  "12": {
+   "zoom": 15,
+   "preset": 2,
+   "sfx": 3,
+   "musica": 1,
+   "_seg": 60
+  },
+  "13": {
+   "zoom": 13,
+   "preset": 2,
+   "sfx": 3,
+   "musica": 4,
+   "_seg": 60
+  },
+  "14": {
+   "zoom": 1,
+   "preset": 2,
+   "sfx": 2,
+   "musica": 1,
+   "_seg": 25.0
+  }
+ }
+}

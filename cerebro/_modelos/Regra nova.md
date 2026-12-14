@@ -1,0 +1,1 @@
+- **{{regra em uma frase}}** (editor 2, {{vídeo}}, {{date:DD/MM}}, minuto {{HH:MM:SS:FF}}): {{explicação curta e exemplo}}.

@@ -1,0 +1,10 @@
+# lixo que o Python, o Obsidian e o Premiere refazem sozinhos
+__pycache__/
+*.pyc
+workspace.json
+workspace-mobile.json
+.trash/
+Adobe Premiere Pro Audio Previews/
+Adobe Premiere Pro Auto-Save/
+# nunca vai para o GitHub: conversas do Claude
+*.jsonl

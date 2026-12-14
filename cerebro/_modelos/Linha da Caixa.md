@@ -1,0 +1,1 @@
+| {{date:DD/MM}} | {{vídeo}} | {{minuto}} | {{etapa 1, 2 ou 3}} | Editor 2: {{o que aconteceu}} | {{nota onde a regra foi anotada}} | 1 |

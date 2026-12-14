@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="3">
+  <Sequence ObjectUID="s1" Version="12">
+    <TrackGroups Version="1"><TrackGroup Version="1" Index="0"><First>video</First><Second ObjectRef="10"/></TrackGroup></TrackGroups>
+    <Name>TIME LINE (teste presets)</Name>
+  </Sequence>
+  <Sequence ObjectUID="s9" Version="12"><Name>_nest gameplay</Name></Sequence>
+  <VideoTrackGroup ObjectID="10"><TrackGroup><Tracks><Track Index="0" ObjectURef="t1"/><Track Index="1" ObjectURef="t2"/><Track Index="2" ObjectURef="t3"/></Tracks></TrackGroup></VideoTrackGroup>
+  <VideoClipTrack ObjectUID="t1"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="100"/></TrackItems></ClipItems></VideoClipTrack>
+  <VideoClipTrack ObjectUID="t2"><ClipItems><TrackItems></TrackItems></ClipItems></VideoClipTrack>
+  <VideoClipTrack ObjectUID="t3"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="110"/></TrackItems></ClipItems></VideoClipTrack>
+  <VideoClipTrackItem ObjectID="100"><ClipTrackItem><TrackItem><End>5080320000000</End></TrackItem><SubClip ObjectRef="101"/></ClipTrackItem></VideoClipTrackItem>
+  <SubClip ObjectID="101"><Clip ObjectRef="102"/><Name>_nest gameplay</Name></SubClip>
+  <VideoClip ObjectID="102"><Clip><Source ObjectRef="50"/><InPoint>0</InPoint></Clip></VideoClip>
+  <VideoClipTrackItem ObjectID="110"><ClipTrackItem><TrackItem><Start>2540160000000</Start><End>3048192000000</End></TrackItem><SubClip ObjectRef="111"/></ClipTrackItem></VideoClipTrackItem>
+  <SubClip ObjectID="111"><Clip ObjectRef="112"/><Name>_nest gameplay</Name></SubClip>
+  <VideoClip ObjectID="112"><Clip><Source ObjectRef="50"/><InPoint>1490311872000</InPoint></Clip></VideoClip>
+  <VideoClipTrackItem ObjectID="120"><ClipTrackItem><TrackItem><Start>3810240000000</Start><End>4064256000000</End></TrackItem><SubClip ObjectRef="121"/></ClipTrackItem></VideoClipTrackItem>
+  <SubClip ObjectID="121"><Clip ObjectRef="122"/><Name>_nest gameplay</Name></SubClip>
+  <VideoClip ObjectID="122"><Clip><Source ObjectRef="50"/><InPoint>152409600000000</InPoint></Clip></VideoClip>
+  <VideoSequenceSource ObjectID="50"><SequenceSource><Sequence ObjectURef="s9"/></SequenceSource></VideoSequenceSource>
+</PremiereData>

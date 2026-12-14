@@ -1,0 +1,6 @@
+secretas.wav: 4 s da voz (A4) de "roube um ovo bosses sumiram", bruto 410,5 s a 414,5 s.
+Fala: "Acredito que uma das areas secretas e esta daqui."
+O fim de "daqui" cai abaixo de -50 dB em 2,96 s deste arquivo (medido com rms.py a cada 30 ms).
+Com o corte seco (--margin 0s,0s) o trecho acabava em 2,90 s e comia o final da palavra.
+
+Refeito em 2026-12-08: a correcao aprovada e o 2o passe bordas_pela_voz.py (-45 dB). A voz cai abaixo de -45 dB em 2,92 s; o teste exige fim entre 2,92 s e 3,25 s.

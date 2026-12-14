@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="3">
+  <Sequence ObjectUID="s1"><TrackGroups><TrackGroup Index="0"><Second ObjectRef="9"/></TrackGroup><TrackGroup Index="1"><Second ObjectRef="10"/></TrackGroup></TrackGroups><Name>TIME LINE (teste presets)</Name></Sequence>
+  <VideoTrackGroup ObjectID="9"><Tracks><Track Index="0" ObjectURef="v1"/><Track Index="1" ObjectURef="v2"/><Track Index="2" ObjectURef="v3"/></Tracks></VideoTrackGroup>
+  <AudioTrackGroup ObjectID="10"><Tracks><Track Index="0" ObjectURef="a1"/><Track Index="1" ObjectURef="a2"/></Tracks></AudioTrackGroup>
+  <VideoClipTrack ObjectUID="v1"><TrackItems><TrackItem ObjectRef="11"/></TrackItems></VideoClipTrack>
+  <VideoClipTrack ObjectUID="v2"/>
+  <VideoClipTrack ObjectUID="v3"><TrackItems><TrackItem ObjectRef="12"/><TrackItem ObjectRef="13"/><TrackItem ObjectRef="14"/></TrackItems></VideoClipTrack>
+  <AudioClipTrack ObjectUID="a1"><TrackItems><TrackItem ObjectRef="111"/></TrackItems></AudioClipTrack>
+  <AudioClipTrack ObjectUID="a2"/>
+  <VideoClipTrackItem ObjectID="11"><ClipTrackItem><TrackItem><Start>0</Start><End>2540160000000</End></TrackItem><SubClip ObjectRef="30"/></ClipTrackItem></VideoClipTrackItem>
+  <VideoClipTrackItem ObjectID="12"><ClipTrackItem><TrackItem><Start>2362348800000</Start><End>2540160000000</End></TrackItem><SubClip ObjectRef="31"/></ClipTrackItem></VideoClipTrackItem>
+  <VideoClipTrackItem ObjectID="13"><ClipTrackItem><TrackItem><Start>2540160000000</Start><End>3035491200000</End></TrackItem><SubClip ObjectRef="31"/></ClipTrackItem></VideoClipTrackItem>
+  <VideoClipTrackItem ObjectID="14"><ClipTrackItem><TrackItem><Start>3035491200000</Start><End>3195521280000</End></TrackItem><SubClip ObjectRef="31"/></ClipTrackItem></VideoClipTrackItem>
+  <AudioClipTrackItem ObjectID="111"><ClipTrackItem><TrackItem><Start>0</Start><End>2540160000000</End></TrackItem><SubClip ObjectRef="32"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="30"><Name>_nest gameplay</Name></SubClip>
+  <SubClip ObjectID="31"><Name>Transição chroma key.mp4</Name></SubClip>
+  <SubClip ObjectID="32"><Name>roube um ovo bosses sumiram</Name></SubClip>
+</PremiereData>

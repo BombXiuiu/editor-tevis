@@ -1,0 +1,25 @@
+EXEMPLOS do vídeo modelo "12-12 Tevis" (decupagem)
+
+O que é "12-12": é o NOME do projeto do vídeo. Ele foi criado no dia 12/12/2026. As 3 etapas foram aprovadas
+pelo editor 2 em 13/12/2026, e esse vídeo virou a régua dos próximos (ver o Protocolo do cérebro).
+Estes são os scripts que o Claude usou na decupagem dele. Ficam aqui como exemplo pronto para copiar e adaptar.
+
+Como rodar
+- Os arquivos de entrada (a1.m4a, a1.srt, keep_v*.txt, cutout_v*.txt, editor2_*.csv, falas_tl.txt) ficam numa pasta de
+  trabalho do vídeo. Diga qual é pela variável PASTA_TRABALHO; sem ela, vale a pasta atual. Exemplo:
+    $env:PASTA_TRABALHO = "<pasta de trabalho>"; python -I v6.py
+- comparar.py e continuar.py também leem o XML da decupagem: variável XML_DECUPADO
+  (padrão: Desktop\EDITAR\12-12 Tevis\12-12 Tevis_decupado.xml).
+- Os arquivos de entrada do 12-12 NÃO estão guardados (ficavam na pasta temporária do Claude). Num vídeo novo, eles
+  saem do passo a passo da skill (extrair a voz, transcrever, cortar).
+- Tempos, cortes e nomes dentro dos scripts são do 12-12. Leia o script antes e troque o que for do vídeo.
+
+O que cada um faz (o corte do 12-12 teve 6 versões)
+- palavras.py: as palavras do a1.srt, com tempo, entre dois tempos do bruto.
+- repetidas.py: acha recomeços e frases repetidas.
+- emenda.py: acha o ponto limpo para emendar (volume da voz).
+- regra.py + borda.py: corte rente à voz (-42 dB no fim, -38 dB no começo), a regra que o editor 2 ensinou.
+- continuar.py: recomeços e erros colados (usa regra.py, que fica nesta pasta).
+- v6.py: gera o corte final (versão 6; usa regra.py).
+- comparar.py: compara a versão do Claude com a corrigida pelo editor.
+- falas_tl.py: as falas no tempo da timeline (a montagem usa). mapa.py: tempo do bruto -> tempo da timeline.

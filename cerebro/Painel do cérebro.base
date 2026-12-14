@@ -1,0 +1,55 @@
+filters:
+  and:
+    - file.ext == "md"
+    - tipo != "gerado"
+    - tipo != "antigo"
+    - not:
+        - file.inFolder("_modelos")
+        - file.inFolder("0 Claude")
+formulas:
+  dias_sem_mexer: (now() - file.mtime).days
+properties:
+  note.tipo:
+    displayName: Tipo
+  note.etapa:
+    displayName: Etapa
+  file.mtime:
+    displayName: Mudou em
+  formula.dias_sem_mexer:
+    displayName: Dias sem mexer
+views:
+  - type: table
+    name: Por etapa
+    groupBy:
+      property: etapa
+      direction: ASC
+    order:
+      - file.name
+      - tipo
+      - file.mtime
+    sort:
+      - property: tipo
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Mudou nos últimos 7 dias
+    filters:
+      and:
+        - (now() - file.mtime).days <= 7
+    order:
+      - file.name
+      - etapa
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Mais tempo sem mexer
+    order:
+      - file.name
+      - etapa
+      - formula.dias_sem_mexer
+    sort:
+      - property: formula.dias_sem_mexer
+        direction: DESC

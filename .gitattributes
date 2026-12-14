@@ -1,0 +1,10 @@
+# Os arquivos vao e voltam do GitHub exatamente iguais (sem trocar fim de linha).
+* -text
+*.prproj binary
+*.prfpset binary
+*.mp3 binary
+*.wav binary
+*.mp4 binary
+*.mov binary
+*.png binary
+*.jpg binary

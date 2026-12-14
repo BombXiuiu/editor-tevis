@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="3">
+  <Sequence ObjectUID="s1" Version="12">
+    <TrackGroups Version="1">
+      <TrackGroup Version="1" Index="1"><First>audio</First><Second ObjectRef="10"/></TrackGroup>
+    </TrackGroups>
+    <Name>TIME LINE (teste presets)</Name>
+  </Sequence>
+  <AudioTrackGroup ObjectID="10"><Tracks><Track Index="0" ObjectURef="t1"/><Track Index="1" ObjectURef="t2"/></Tracks></AudioTrackGroup>
+  <AudioClipTrack ObjectUID="t1"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="20"/></TrackItems></ClipItems></AudioClipTrack>
+  <AudioClipTrack ObjectUID="t2"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="21"/></TrackItems></ClipItems></AudioClipTrack>
+  <AudioClipTrackItem ObjectID="20"><ClipTrackItem><TrackItem><Start>0</Start></TrackItem><SubClip ObjectRef="30"/></ClipTrackItem></AudioClipTrackItem>
+  <AudioClipTrackItem ObjectID="21"><ClipTrackItem><TrackItem><Start>55245480000000</Start></TrackItem><SubClip ObjectRef="31"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="30"><Clip ObjectRef="40"/><Name>voz.wav</Name></SubClip>
+  <SubClip ObjectID="31"><Clip ObjectRef="41"/><Name>_nest webcam</Name></SubClip>
+  <AudioClip ObjectID="40"><Clip><Source ObjectRef="50"/></Clip></AudioClip>
+  <AudioClip ObjectID="41"><Clip><Source ObjectRef="51"/></Clip></AudioClip>
+  <AudioMediaSource ObjectID="50"/>
+  <AudioSequenceSource ObjectID="51"/>
+</PremiereData>

@@ -1,0 +1,11 @@
+{
+    "type":  "stdio",
+    "command":  "node",
+    "args":  [
+                 "%USERPROFILE%/AppData/Roaming/npm/node_modules/premiere-pro-mcp/dist/index.js"
+             ],
+    "env":  {
+                "PREMIERE_MCP_CAPABILITIES":  "inspect,edit,export,filesystem,unsafe-script",
+                "PREMIERE_TEMP_DIR":  "%USERPROFILE%\\premiere-mcp-temp"
+            }
+}

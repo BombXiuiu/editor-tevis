@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="3">
+  <Sequence ObjectUID="s1"><TrackGroups><TrackGroup Index="1"><Second ObjectRef="10"/></TrackGroup></TrackGroups><Name>TIME LINE (teste presets)</Name></Sequence>
+  <AudioTrackGroup ObjectID="10"><Tracks><Track Index="0" ObjectURef="t1"/><Track Index="1" ObjectURef="t2"/><Track Index="2" ObjectURef="t3"/></Tracks></AudioTrackGroup>
+  <AudioClipTrack ObjectUID="t1"/>
+  <AudioClipTrack ObjectUID="t2"/>
+  <AudioClipTrack ObjectUID="t3"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="20"/></TrackItems></ClipItems></AudioClipTrack>
+  <AudioClipTrackItem ObjectID="20"><ClipTrackItem><TrackItem><Start>2540160000000</Start><End>2578262400000</End></TrackItem><SubClip ObjectRef="30"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="30"><Clip ObjectRef="40"/><Name>Swoosh 02.mp3</Name></SubClip>
+  <AudioClip ObjectID="40"><Clip><Source ObjectRef="50"/><InPoint>0</InPoint></Clip></AudioClip>
+  <AudioMediaSource ObjectID="50"><MediaSource><Media ObjectURef="m1"/></MediaSource></AudioMediaSource>
+  <Media ObjectUID="m1"><RelativePath>som_com_silencio_no_inicio.wav</RelativePath><FilePath>C:/nao/existe/x.wav</FilePath></Media>
+</PremiereData>

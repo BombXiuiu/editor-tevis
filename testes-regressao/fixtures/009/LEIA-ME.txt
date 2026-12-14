@@ -1,0 +1,6 @@
+Fixtures do teste 009 (situações). Cópias pequenas das fichas de Editor\4 Situações em 09/12/2026.
+boa              = biblioteca certa (tem que passar)
+conflito         = situação nova com gatilho "que isso" que rouba o caso aprovado "Que? Que isso?" (tem que falhar)
+ativa_sem_caso   = situação marcada ativa sem nenhum caso aprovado (tem que falhar)
+som_inexistente  = ficha cita um som que não existe em Arquivos (tem que falhar)
+fora_do_indice   = ficha que não está listada em Situações.md (tem que falhar)

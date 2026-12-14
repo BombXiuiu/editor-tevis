@@ -1,0 +1,5 @@
+- [Perguntar com minuto](perguntar-com-minuto.md) — dúvida de corte: perguntar com o minuto da sequência nova
+- [Versões só no fim](versoes-so-apagar-no-fim.md) — não apagar sequências antigas até o vídeo terminar; no fim de cada vídeo, perguntar sobre a limpeza
+- [Premiere em inglês](premiere-em-ingles.md) — desde 12/12 en_US; nomes de efeito em inglês no ExtendScript
+- [GitHub: o que enviar](github-o-que-enviar.md) — sempre projetos finalizados (com a fala) + presets-molde mais novos; uma branch por editor; nunca música licenciada
+- Regras de edição ficam no cérebro (`Desktop\Editor\Protocolo.md`). Papel e fluxo dos 2 editores: `.claude\CLAUDE.md`.

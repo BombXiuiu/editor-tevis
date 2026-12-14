@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PremiereData Version="3">
+  <Sequence ObjectUID="s1"><TrackGroups><TrackGroup Index="1"><First>audio</First><Second ObjectRef="500"/></TrackGroup></TrackGroups><Name>TIME LINE (teste presets)</Name></Sequence>
+  <Sequence ObjectUID="s2"><TrackGroups><TrackGroup Index="1"><First>audio</First><Second ObjectRef="511"/></TrackGroup></TrackGroups><Name>TIME LINE (trilha)</Name></Sequence>
+  <AudioClipTrackItem ObjectID="1010"><ClipTrackItem><TrackItem><Start>0</Start><End>2184537600000</End></TrackItem><SubClip ObjectRef="1011"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1011"><Clip ObjectRef="1012"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1012"><Clip><Source ObjectRef="60"/><InPoint>0</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1020"><ClipTrackItem><TrackItem><Start>2184537600000</Start><End>3048192000000</End></TrackItem><SubClip ObjectRef="1021"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1021"><Clip ObjectRef="1022"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1022"><Clip><Source ObjectRef="60"/><InPoint>2184537600000</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1030"><ClipTrackItem><TrackItem><Start>3048192000000</Start><End>5080320000000</End></TrackItem><SubClip ObjectRef="1031"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1031"><Clip ObjectRef="1032"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1032"><Clip><Source ObjectRef="60"/><InPoint>7620480000000</InPoint></Clip></AudioClip>
+  <AudioTrackGroup ObjectID="500"><TrackGroup><Tracks><Track Index="0" ObjectURef="ts1"/></Tracks></TrackGroup></AudioTrackGroup>
+  <AudioClipTrack ObjectUID="ts1"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="1010"/><TrackItem Index="1" ObjectRef="1020"/><TrackItem Index="2" ObjectRef="1030"/></TrackItems></ClipItems></AudioClipTrack>
+  <AudioClipTrackItem ObjectID="1040"><ClipTrackItem><TrackItem><Start>0</Start><End>1270080000000</End></TrackItem><SubClip ObjectRef="1041"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1041"><Clip ObjectRef="1042"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1042"><Clip><Source ObjectRef="60"/><InPoint>0</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1050"><ClipTrackItem><TrackItem><Start>1270080000000</Start><End>2184537600000</End></TrackItem><SubClip ObjectRef="1051"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1051"><Clip ObjectRef="1052"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1052"><Clip><Source ObjectRef="60"/><InPoint>1270080000000</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1060"><ClipTrackItem><TrackItem><Start>2184537600000</Start><End>3048192000000</End></TrackItem><SubClip ObjectRef="1061"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1061"><Clip ObjectRef="1062"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1062"><Clip><Source ObjectRef="60"/><InPoint>2184537600000</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1070"><ClipTrackItem><TrackItem><Start>3048192000000</Start><End>3810240000000</End></TrackItem><SubClip ObjectRef="1071"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1071"><Clip ObjectRef="1072"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1072"><Clip><Source ObjectRef="61"/><InPoint>0</InPoint></Clip></AudioClip>
+  <AudioClipTrackItem ObjectID="1080"><ClipTrackItem><TrackItem><Start>3810240000000</Start><End>5842368000000</End></TrackItem><SubClip ObjectRef="1081"/></ClipTrackItem></AudioClipTrackItem>
+  <SubClip ObjectID="1081"><Clip ObjectRef="1082"/><Name>x</Name></SubClip>
+  <AudioClip ObjectID="1082"><Clip><Source ObjectRef="60"/><InPoint>7620480000000</InPoint></Clip></AudioClip>
+  <AudioTrackGroup ObjectID="511"><TrackGroup><Tracks><Track Index="0" ObjectURef="ts2"/></Tracks></TrackGroup></AudioTrackGroup>
+  <AudioClipTrack ObjectUID="ts2"><ClipItems><TrackItems><TrackItem Index="0" ObjectRef="1040"/><TrackItem Index="1" ObjectRef="1050"/><TrackItem Index="2" ObjectRef="1060"/><TrackItem Index="3" ObjectRef="1070"/><TrackItem Index="4" ObjectRef="1080"/></TrackItems></ClipItems></AudioClipTrack>
+  <AudioMediaSource ObjectID="60"><Media ObjectURef="m1"/></AudioMediaSource>
+  <AudioMediaSource ObjectID="61"><Media ObjectURef="m2"/></AudioMediaSource>
+  <Media ObjectUID="m1"><FilePath>C:\GRAVACOES\bruto.mp4</FilePath></Media>
+  <Media ObjectUID="m2"><FilePath>C:\EDITAR\bono.mp4</FilePath></Media>
+</PremiereData>

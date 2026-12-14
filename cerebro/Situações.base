@@ -1,0 +1,33 @@
+filters:
+  and:
+    - not:
+        - 'file.inFolder("_modelos")'
+    - 'tipo == "situação"'
+properties:
+  note.estado:
+    displayName: Estado
+  file.mtime:
+    displayName: "Mudou em"
+views:
+  - type: table
+    name: "Situações"
+    groupBy:
+      property: note.estado
+      direction: ASC
+    order:
+      - file.name
+      - estado
+      - file.mtime
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: kanban
+    name: "Quadro"
+    groupBy:
+      property: note.estado
+      direction: ASC
+    groupOrder:
+      - proposta
+      - ativa
+    order:
+      - file.name

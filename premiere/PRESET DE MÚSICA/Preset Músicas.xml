@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="4">
+<sequence id="seq-1"><name>Preset Músicas</name><duration>699384</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate>
+<timecode><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><string>00:00:00:00</string><frame>0</frame><displayformat>NDF</displayformat></timecode>
+<media><video><format><samplecharacteristics><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><width>1920</width><height>1080</height><pixelaspectratio>square</pixelaspectratio><fielddominance>none</fielddominance></samplecharacteristics></format><track/></video>
+<audio><numOutputChannels>2</numOutputChannels><format><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics></format>
+<track>
+<clipitem id="clip-1"><name>MEGALOVANIA - 320</name><enabled>TRUE</enabled><duration>9351</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>0</start><end>961</end><in>0</in><out>961</out>
+<file id="file-1"><name>MEGALOVANIA - 320.MP3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Users/Public/AppData/Flixmate/Flixmate%20downloads/MEGALOVANIA%20-%20320.MP3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9351</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-2"><name>068. Death By Glamour (UNDERTALE Soundtrack) - Toby Fox - 320</name><enabled>TRUE</enabled><duration>8318</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>1320</start><end>1821</end><in>0</in><out>501</out>
+<file id="file-3"><name>068. Death By Glamour (UNDERTALE Soundtrack) - Toby Fox - 320.MP3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Users/Public/AppData/Flixmate/Flixmate%20downloads/068.%20Death%20By%20Glamour%20%28UNDERTALE%20Soundtrack%29%20-%20Toby%20Fox%20-%20320.MP3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>8318</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-3"><name>Undertale OST - Spider Dance</name><enabled>TRUE</enabled><duration>11571</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>2206</start><end>2503</end><in>102</in><out>399</out>
+<file id="file-4"><name>Undertale OST - Spider Dance.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/COME%C3%87O%20DE%20V%C3%8DDEO/Undertale%20OST%20-%20Spider%20Dance.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>11571</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-4"><name>Sonic Mania OST - Mirage Saloon</name><enabled>TRUE</enabled><duration>8554</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>3097</start><end>6207</end><in>0</in><out>3110</out>
+<file id="file-5"><name>Sonic Mania OST - Mirage Saloon.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/COME%C3%87O%20DE%20V%C3%8DDEO/Sonic%20Mania%20OST%20-%20Mirage%20Saloon.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>8554</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-5"><name>Sonic The Hedgehog OST - Green Hill Zone</name><enabled>TRUE</enabled><duration>8478</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>7046</start><end>7401</end><in>30</in><out>385</out>
+<file id="file-6"><name>Sonic The Hedgehog OST - Green Hill Zone.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/COME%C3%87O%20DE%20V%C3%8DDEO/Sonic%20The%20Hedgehog%20OST%20-%20Green%20Hill%20Zone.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>8478</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.501187</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-6"><name>Música Triste</name><enabled>TRUE</enabled><duration>1237</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>17861</start><end>19093</end><in>0</in><out>1232</out>
+<file id="file-7"><name>Música Triste.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/TRISTE/M%C3%BAsica%20Triste.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>1237</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-7"><name>In the Hall of the Mountain King - Background Music (HD)</name><enabled>TRUE</enabled><duration>9173</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>34105</start><end>35529</end><in>0</in><out>1424</out>
+<file id="file-8"><name>In the Hall of the Mountain King - Background Music (HD).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/TENS%C3%83O/In%20the%20Hall%20of%20the%20Mountain%20King%20-%20Background%20Music%20%28HD%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9173</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-8"><name>Conker_s Bad Fur Day Windy &amp; Co.</name><enabled>TRUE</enabled><duration>32251</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>35536</start><end>37620</end><in>29</in><out>2113</out>
+<file id="file-9"><name>Conker_s Bad Fur Day Windy &amp; Co..mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Conker_s%20Bad%20Fur%20Day%20Windy%20%26%20Co..mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>32251</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.505494</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-9"><name>Gohma Appears - The Legend of Zelda The Wind Waker HD [OST]</name><enabled>TRUE</enabled><duration>1504</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>37811</start><end>39279</end><in>35</in><out>1503</out>
+<file id="file-10"><name>Gohma Appears - The Legend of Zelda The Wind Waker HD [OST].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/MEDO/Gohma%20Appears%20-%20The%20Legend%20of%20Zelda%20The%20Wind%20Waker%20HD%20%5BOST%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>1504</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-10"><name>Dream Speedrun</name><enabled>TRUE</enabled><duration>19136</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>47966</start><end>52427</end><in>71</in><out>4532</out>
+<file id="file-11"><name>Dream Speedrun.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/TENS%C3%83O/Dream%20Speedrun.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>19136</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-11"><name>Gossip Talk</name><enabled>TRUE</enabled><duration>7430</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>53922</start><end>54868</end><in>0</in><out>946</out>
+<file id="file-12"><name>Gossip Talk.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/TENS%C3%83O/Gossip%20Talk.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7430</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-12"><name>In the Hall of the Mountain King - Background Music (HD)</name><enabled>TRUE</enabled><duration>9173</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>55017</start><end>56646</end><in>0</in><out>1629</out>
+<file id="file-13"><name>In the Hall of the Mountain King - Background Music (HD).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/TENS%C3%83O/In%20the%20Hall%20of%20the%20Mountain%20King%20-%20Background%20Music%20%28HD%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9173</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-13"><name>Mick Gordon - The Only Thing They Fear Is You (DOOM Eternal OST)</name><enabled>TRUE</enabled><duration>32236</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>57687</start><end>58068</end><in>0</in><out>381</out>
+<file id="file-14"><name>Mick Gordon - The Only Thing They Fear Is You (DOOM Eternal OST).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/TENS%C3%83O/Mick%20Gordon%20-%20The%20Only%20Thing%20They%20Fear%20Is%20You%20%28DOOM%20Eternal%20OST%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>32236</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-14"><name>Patrick Patrikios Forget Me Not</name><enabled>TRUE</enabled><duration>11734</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>58219</start><end>59107</end><in>0</in><out>888</out>
+<file id="file-15"><name>Patrick Patrikios Forget Me Not.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/TENS%C3%83O/Patrick%20Patrikios%20Forget%20Me%20Not.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>11734</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-15"><name>NARUTO TENSÃO</name><enabled>TRUE</enabled><duration>5136</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>59224</start><end>59952</end><in>48</in><out>776</out>
+<file id="file-16"><name>NARUTO TENSÃO.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/TENS%C3%83O/NARUTO%20TENS%C3%83O.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>5136</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-16"><name>Ghostpocalypse (Action Music) - Background Music (HD)</name><enabled>TRUE</enabled><duration>6649</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>60118</start><end>60689</end><in>0</in><out>571</out>
+<file id="file-17"><name>Ghostpocalypse (Action Music) - Background Music (HD).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/TENS%C3%83O/Ghostpocalypse%20%28Action%20Music%29%20-%20Background%20Music%20%28HD%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6649</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-17"><name>Undertale OST - Sans</name><enabled>TRUE</enabled><duration>3043</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>71939</start><end>72480</end><in>20</in><out>561</out>
+<file id="file-18"><name>Undertale OST - Sans.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Undertale%20OST%20-%20Sans.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>3043</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-18"><name>Wii Shop Channel Main Theme</name><enabled>TRUE</enabled><duration>6616</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>73781</start><end>75146</end><in>19</in><out>1384</out>
+<file id="file-19"><name>Wii Shop Channel Main Theme.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Wii%20Shop%20Channel%20Main%20Theme.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6616</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-19"><name>Funny Quirky Comedy (Free Download Background Music)</name><enabled>TRUE</enabled><duration>9267</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>77856</start><end>78702</end><in>28</in><out>874</out>
+<file id="file-20"><name>Funny Quirky Comedy (Free Download Background Music).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Funny%20Quirky%20Comedy%20%28Free%20Download%20Background%20Music%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9267</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-20"><name>Grandpa_s House - The Legend of Zelda The Wind Waker</name><enabled>TRUE</enabled><duration>3414</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>78760</start><end>79508</end><in>19</in><out>767</out>
+<file id="file-21"><name>Grandpa_s House - The Legend of Zelda The Wind Waker.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Grandpa_s%20House%20-%20The%20Legend%20of%20Zelda%20The%20Wind%20Waker.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>3414</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-21"><name>Nangoku Kaze desu ga, Nani ka</name><enabled>TRUE</enabled><duration>4151</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>80297</start><end>80982</end><in>130</in><out>815</out>
+<file id="file-22"><name>Nangoku Kaze desu ga, Nani ka.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Nangoku%20Kaze%20desu%20ga%2C%20Nani%20ka.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4151</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.501187</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-22"><name>SpongeBob SquarePants Production Music - Tomfoolery</name><enabled>TRUE</enabled><duration>7590</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>81033</start><end>81262</end><in>0</in><out>229</out>
+<file id="file-23"><name>SpongeBob SquarePants Production Music - Tomfoolery.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/SpongeBob%20SquarePants%20Production%20Music%20-%20Tomfoolery.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7590</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.354813</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-23"><name>SpongeBob SquarePants Production Music - Tomfoolery</name><enabled>TRUE</enabled><duration>7590</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>81262</start><end>81590</end><in>229</in><out>557</out>
+<file id="file-23"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-24"><name>SpongeBob SquarePants Production Music - Tomfoolery</name><enabled>TRUE</enabled><duration>7590</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>81590</start><end>81880</end><in>557</in><out>847</out>
+<file id="file-23"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.354813</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-25"><name>Sonic Mania OST - Mirage Saloon</name><enabled>TRUE</enabled><duration>8554</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>82941</start><end>83342</end><in>11</in><out>412</out>
+<file id="file-5"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-26"><name>Path to Follow – Jingle Punks (No Copyright Music) [CEek1N4wSHA]</name><enabled>TRUE</enabled><duration>4020</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>83423</start><end>84346</end><in>98</in><out>1021</out>
+<file id="file-24"><name>Path to Follow – Jingle Punks (No Copyright Music) [CEek1N4wSHA].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Path%20to%20Follow%20%E2%80%93%20Jingle%20Punks%20%28No%20Copyright%20Music%29%20%5BCEek1N4wSHA%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4020</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-27"><name>Sonic Mania OST - Mirage Saloon</name><enabled>TRUE</enabled><duration>8554</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>84414</start><end>85036</end><in>9</in><out>631</out>
+<file id="file-5"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-28"><name>Marty Gots a Plan [RhRNWAbeBpE]</name><enabled>TRUE</enabled><duration>9980</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>85714</start><end>86220</end><in>19</in><out>525</out>
+<file id="file-25"><name>Marty Gots a Plan [RhRNWAbeBpE].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Marty%20Gots%20a%20Plan%20%5BRhRNWAbeBpE%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9980</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-29"><name>Fluffing a Duck [6hBDh3dRvLc]</name><enabled>TRUE</enabled><duration>4039</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>86241</start><end>86523</end><in>0</in><out>282</out>
+<file id="file-26"><name>Fluffing a Duck [6hBDh3dRvLc].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Fluffing%20a%20Duck%20%5B6hBDh3dRvLc%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4039</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-30"><name>Sneaky Adventure [2SppruC0G5k]</name><enabled>TRUE</enabled><duration>4403</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>86559</start><end>87012</end><in>5</in><out>458</out>
+<file id="file-27"><name>Sneaky Adventure [2SppruC0G5k].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Sneaky%20Adventure%20%5B2SppruC0G5k%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4403</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-31"><name>Hidden Agenda [IFNerD315hU]</name><enabled>TRUE</enabled><duration>8095</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>87033</start><end>87869</end><in>32</in><out>868</out>
+<file id="file-28"><name>Hidden Agenda [IFNerD315hU].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Hidden%20Agenda%20%5BIFNerD315hU%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>8095</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-32"><name>Sneaky Snooper (Jason Shaw) - Background Music (HD) [lAX8c9p9bHI]</name><enabled>TRUE</enabled><duration>3719</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>87901</start><end>88627</end><in>23</in><out>749</out>
+<file id="file-29"><name>Sneaky Snooper (Jason Shaw) - Background Music (HD) [lAX8c9p9bHI].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Sneaky%20Snooper%20%28Jason%20Shaw%29%20-%20Background%20Music%20%28HD%29%20%5BlAX8c9p9bHI%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>3719</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-33"><name>Scheming Weasel Faster (Kevin Macleod) - Background Music (HD) [Xi69bI9vKDg]</name><enabled>TRUE</enabled><duration>5352</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>88652</start><end>89652</end><in>25</in><out>1025</out>
+<file id="file-30"><name>Scheming Weasel Faster (Kevin Macleod) - Background Music (HD) [Xi69bI9vKDg].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20CALMA/Scheming%20Weasel%20Faster%20%28Kevin%20Macleod%29%20-%20Background%20Music%20%28HD%29%20%5BXi69bI9vKDg%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>5352</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-34"><name>Under_the_Marquee</name><enabled>TRUE</enabled><duration>7711</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>101224</start><end>102148</end><in>4</in><out>928</out>
+<file id="file-31"><name>Under_the_Marquee.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Under_the_Marquee.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7711</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.350752</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-35"><name>Wii Shop Channel Main Theme</name><enabled>TRUE</enabled><duration>6616</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>102233</start><end>103531</end><in>0</in><out>1298</out>
+<file id="file-19"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-36"><name>Conker_s Bad Fur Day Windy &amp; Co.</name><enabled>TRUE</enabled><duration>32251</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>104277</start><end>104541</end><in>83</in><out>347</out>
+<file id="file-9"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-37"><name>Conker_s Bad Fur Day Windy &amp; Co.</name><enabled>TRUE</enabled><duration>32251</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>104541</start><end>105543</end><in>347</in><out>1349</out>
+<file id="file-9"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-38"><name>Monkeys Spinning Monkeys</name><enabled>TRUE</enabled><duration>7596</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>105543</start><end>106366</end><in>7</in><out>830</out>
+<file id="file-32"><name>Monkeys Spinning Monkeys.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Monkeys%20Spinning%20Monkeys.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7596</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-39"><name>Shop - The Legend of Zelda Ocarina of Time</name><enabled>TRUE</enabled><duration>7920</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>106594</start><end>107128</end><in>73</in><out>607</out>
+<file id="file-33"><name>Shop - The Legend of Zelda Ocarina of Time.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Shop%20-%20The%20Legend%20of%20Zelda%20Ocarina%20of%20Time.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7920</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-40"><name>Música de Elevador - [Efeitos Sonoros Nerzinho]</name><enabled>TRUE</enabled><duration>1146</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>107128</start><end>108274</end><in>0</in><out>1146</out>
+<file id="file-34"><name>Música de Elevador - [Efeitos Sonoros Nerzinho].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/M%C3%BAsica%20de%20Elevador%20-%20%5BEfeitos%20Sonoros%20Nerzinho%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>1146</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-41"><name>Lynn Music Boulangerie - Background Music (HD) [1qAcxy8whyE]</name><enabled>TRUE</enabled><duration>5424</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>109001</start><end>110414</end><in>0</in><out>1413</out>
+<file id="file-35"><name>Lynn Music Boulangerie - Background Music (HD) [1qAcxy8whyE].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Lynn%20Music%20Boulangerie%20-%20Background%20Music%20%28HD%29%20%5B1qAcxy8whyE%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>5424</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.501187</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-42"><name>Jazz In Paris [_biYHnOtF0g]</name><enabled>TRUE</enabled><duration>6133</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>110479</start><end>112734</end><in>440</in><out>2695</out>
+<file id="file-36"><name>Jazz In Paris [_biYHnOtF0g].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Jazz%20In%20Paris%20%5B_biYHnOtF0g%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6133</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.251189</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-43"><name>The Legend of Zelda The Wind Waker - Outset Island [Remix]</name><enabled>TRUE</enabled><duration>7782</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>112788</start><end>113867</end><in>0</in><out>1079</out>
+<file id="file-37"><name>The Legend of Zelda The Wind Waker - Outset Island [Remix].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/The%20Legend%20of%20Zelda%20The%20Wind%20Waker%20-%20Outset%20Island%20%5BRemix%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7782</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-44"><name>Música de Elevador - [Efeitos Sonoros Nerzinho]</name><enabled>TRUE</enabled><duration>1146</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>114110</start><end>115256</end><in>0</in><out>1146</out>
+<file id="file-34"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-45"><name>Ending Theme - Super Mario World</name><enabled>TRUE</enabled><duration>15107</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>116177</start><end>117308</end><in>36</in><out>1167</out>
+<file id="file-38"><name>Ending Theme - Super Mario World.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Ending%20Theme%20-%20Super%20Mario%20World.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>15107</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-46"><name>Lost Woods - The Legend of Zelda_ Ocarina of Time OST [V9so9y-8Dgk]</name><enabled>TRUE</enabled><duration>4617</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>117925</start><end>119083</end><in>0</in><out>1158</out>
+<file id="file-39"><name>Lost Woods - The Legend of Zelda_ Ocarina of Time OST [V9so9y-8Dgk].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/M%C3%9ASICA%20PADR%C3%83O%20AGITADA/Lost%20Woods%20-%20The%20Legend%20of%20Zelda_%20Ocarina%20of%20Time%20OST%20%5BV9so9y-8Dgk%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4617</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-47"><name>Ending Theme - Super Mario World</name><enabled>TRUE</enabled><duration>15107</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>119657</start><end>120552</end><in>0</in><out>895</out>
+<file id="file-38"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-48"><name>Undertale OST - Fallen Down</name><enabled>TRUE</enabled><duration>9041</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>141052</start><end>142039</end><in>0</in><out>987</out>
+<file id="file-40"><name>Undertale OST - Fallen Down.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/FINAL%20DE%20V%C3%8DDEO/Undertale%20OST%20-%20Fallen%20Down.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9041</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-49"><name>Undertale - Asgore</name><enabled>TRUE</enabled><duration>10521</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>142359</start><end>145759</end><in>0</in><out>3400</out>
+<file id="file-41"><name>Undertale - Asgore.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/FINAL%20DE%20V%C3%8DDEO/Undertale%20-%20Asgore.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>10521</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-50"><name>Fairy Spring The Legend of Zelda The Wind Waker HD Music Extended HD [GaHDfAOOMug]</name><enabled>TRUE</enabled><duration>55695</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>146263</start><end>147094</end><in>0</in><out>831</out>
+<file id="file-42"><name>Fairy Spring The Legend of Zelda The Wind Waker HD Music Extended HD [GaHDfAOOMug].mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/M%C3%9ASICAS/FINAL%20DE%20V%C3%8DDEO/Fairy%20Spring%20The%20Legend%20of%20Zelda%20The%20Wind%20Waker%20HD%20Music%20Extended%20HD%20%5BGaHDfAOOMug%5D.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>55695</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-51"><name>bbno$ - check (official music video) - 128</name><enabled>TRUE</enabled><duration>7539</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>171113</start><end>178652</end><in>0</in><out>7539</out>
+<file id="file-43"><name>bbno$ - check (official music video) - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/bbno%24%20-%20check%20%28official%20music%20video%29%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7539</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-52"><name>Who's Ready for Tomorrow - 128</name><enabled>TRUE</enabled><duration>6964</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>179928</start><end>186892</end><in>0</in><out>6964</out>
+<file id="file-44"><name>Who's Ready for Tomorrow - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/letradas/Who%27s%20Ready%20for%20Tomorrow%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6964</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-53"><name>Apple dog meme IA compilation - 128</name><enabled>TRUE</enabled><duration>13296</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>188951</start><end>202247</end><in>0</in><out>13296</out>
+<file id="file-45"><name>Apple dog meme IA compilation - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/Apple%20dog%20meme%20IA%20compilation%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>13296</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-54"><name>Beanie - Piano Version - 128</name><enabled>TRUE</enabled><duration>5156</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>204507</start><end>209663</end><in>0</in><out>5156</out>
+<file id="file-46"><name>Beanie - Piano Version - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/Beanie%20-%20Piano%20Version%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>5156</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-55"><name>D$ Luqi - sublime nostalgia (Official Visualizer) - 128</name><enabled>TRUE</enabled><duration>13214</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>212454</start><end>225668</end><in>0</in><out>13214</out>
+<file id="file-47"><name>D$ Luqi - sublime nostalgia (Official Visualizer) - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/D%24%20Luqi%20-%20sublime%20nostalgia%20%28Official%20Visualizer%29%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>13214</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+<filter><effect><name>Audio Levels</name><effectid>audiolevels</effectid><effectcategory>audiolevels</effectcategory><effecttype>audiolevels</effecttype><mediatype>audio</mediatype><parameter><parameterid>level</parameterid><name>Level</name><valuemin>0</valuemin><valuemax>3.98109</valuemax><value>0.148352</value></parameter></effect></filter>
+</clipitem>
+<clipitem id="clip-56"><name>DARK FODASSE - 128</name><enabled>TRUE</enabled><duration>9721</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>228632</start><end>228935</end><in>0</in><out>303</out>
+<file id="file-48"><name>DARK FODASSE - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/DARK%20FODASSE%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9721</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-57"><name>DARK FODASSE - 128</name><enabled>TRUE</enabled><duration>9721</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>228935</start><end>238353</end><in>303</in><out>9721</out>
+<file id="file-48"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-58"><name>Joji - PIXELATED KISSES - 128</name><enabled>TRUE</enabled><duration>6622</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>244499</start><end>251121</end><in>0</in><out>6622</out>
+<file id="file-49"><name>Joji - PIXELATED KISSES - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/Joji%20-%20PIXELATED%20KISSES%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6622</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-59"><name>MARKING TIME, WAITING FOR DEATH - 128</name><enabled>TRUE</enabled><duration>9843</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>252795</start><end>262638</end><in>0</in><out>9843</out>
+<file id="file-50"><name>MARKING TIME, WAITING FOR DEATH - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/MARKING%20TIME%2C%20WAITING%20FOR%20DEATH%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9843</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-60"><name>Song of Healing Reversed - 128</name><enabled>TRUE</enabled><duration>4915</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>265071</start><end>269986</end><in>0</in><out>4915</out>
+<file id="file-51"><name>Song of Healing Reversed - 128.MP3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/meme%2C%20goofy/Song%20of%20Healing%20Reversed%20-%20128.MP3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>4915</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-61"><name>Cult of the Lamb Woolhaven - The Executioner Battle Theme OST - 128</name><enabled>TRUE</enabled><duration>22133</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>270425</start><end>292558</end><in>0</in><out>22133</out>
+<file id="file-52"><name>Cult of the Lamb Woolhaven - The Executioner Battle Theme OST - 128.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/musica%20do%20thiago/ritmo%2C%20ambiente%2C%20incaixavel%2C%20buildup/Cult%20of%20the%20Lamb%20Woolhaven%20-%20The%20Executioner%20Battle%20Theme%20OST%20-%20128.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>22133</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-62"><name>ES_Marching On - Jon Bjork</name><enabled>TRUE</enabled><duration>7943</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>517277</start><end>525220</end><in>0</in><out>7943</out>
+<file id="file-53"><name>ES_Marching On - Jon Bjork.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/%C3%A9pica/ES_Marching%20On%20-%20Jon%20Bjork.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7943</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-63"><name>ES_The Great War - Jon Bjork</name><enabled>TRUE</enabled><duration>9226</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>538850</start><end>548076</end><in>0</in><out>9226</out>
+<file id="file-54"><name>ES_The Great War - Jon Bjork.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/rapida%20a%C3%A7%C3%A3o/ES_The%20Great%20War%20-%20Jon%20Bjork.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9226</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-64"><name>ES_Ascendancy - Jon Sumner</name><enabled>TRUE</enabled><duration>6686</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>570437</start><end>577123</end><in>0</in><out>6686</out>
+<file id="file-55"><name>ES_Ascendancy - Jon Sumner.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/%C3%A9pica/ES_Ascendancy%20-%20Jon%20Sumner.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6686</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-65"><name>Dover Quartet - The Four Seasons Summer 3 Presto Vivaldi</name><enabled>TRUE</enabled><duration>9276</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>596553</start><end>605829</end><in>0</in><out>9276</out>
+<file id="file-56"><name>Dover Quartet - The Four Seasons Summer 3 Presto Vivaldi.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/rapida%20a%C3%A7%C3%A3o/Dover%20Quartet%20-%20The%20Four%20Seasons%20Summer%203%20Presto%20Vivaldi.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9276</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-66"><name>ES_Final Brigade - Max Anson (1)</name><enabled>TRUE</enabled><duration>7021</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>620455</start><end>627476</end><in>0</in><out>7021</out>
+<file id="file-57"><name>ES_Final Brigade - Max Anson (1).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Final%20Brigade%20-%20Max%20Anson%20%281%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7021</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-67"><name>ES_Desert Hurricanes - Christian Andersen</name><enabled>TRUE</enabled><duration>6868</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>633592</start><end>640460</end><in>0</in><out>6868</out>
+<file id="file-58"><name>ES_Desert Hurricanes - Christian Andersen.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Desert%20Hurricanes%20-%20Christian%20Andersen.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6868</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-68"><name>ES_Break Free - Fabien Tell</name><enabled>TRUE</enabled><duration>6013</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>644874</start><end>650887</end><in>0</in><out>6013</out>
+<file id="file-59"><name>ES_Break Free - Fabien Tell.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Break%20Free%20-%20Fabien%20Tell.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6013</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-69"><name>ES_Shark Waters - Experia</name><enabled>TRUE</enabled><duration>7213</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>662059</start><end>669272</end><in>0</in><out>7213</out>
+<file id="file-60"><name>ES_Shark Waters - Experia.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Shark%20Waters%20-%20Experia.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7213</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-70"><name>ES_They Say I'm Mad - Mary Riddle</name><enabled>TRUE</enabled><duration>7679</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>669274</start><end>676953</end><in>0</in><out>7679</out>
+<file id="file-61"><name>ES_They Say I'm Mad - Mary Riddle.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_They%20Say%20I%27m%20Mad%20-%20Mary%20Riddle.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>7679</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-71"><name>ES_Weapon of Choice - Fabien Tell (1)</name><enabled>TRUE</enabled><duration>6776</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>679463</start><end>686239</end><in>0</in><out>6776</out>
+<file id="file-62"><name>ES_Weapon of Choice - Fabien Tell (1).mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Weapon%20of%20Choice%20-%20Fabien%20Tell%20%281%29.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6776</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-72"><name>ES_Weapon of Choice - Fabien Tell</name><enabled>TRUE</enabled><duration>6776</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>692604</start><end>699380</end><in>0</in><out>6776</out>
+<file id="file-63"><name>ES_Weapon of Choice - Fabien Tell.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/msc%20pro%20tevis/msc%20pro%20tevis/suspense/ES_Weapon%20of%20Choice%20-%20Fabien%20Tell.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>6776</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<enabled>TRUE</enabled><locked>FALSE</locked><outputchannelindex>1</outputchannelindex></track>
+<track>
+<clipitem id="clip-73"><name>Undertale - Megalovania</name><enabled>TRUE</enabled><duration>9358</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>0</start><end>3</end><in>0</in><out>3</out>
+<file id="file-2"><name>Undertale - Megalovania.mp3</name><pathurl>file://localhost/C:/Users/PICHAU/Desktop/Arquivos/PRESET%20DE%20M%C3%9ASICA/M%C3%8DDIAS/Desktop/TEVIS%20EDI%C3%87%C3%83O/M%C3%9ASICAS/COME%C3%87O%20DE%20V%C3%8DDEO/Undertale%20-%20Megalovania.mp3</pathurl><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><duration>9358</duration><media><audio><samplecharacteristics><depth>16</depth><samplerate>48000</samplerate></samplecharacteristics><channelcount>2</channelcount></audio></media></file>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<clipitem id="clip-74"><name>NARUTO TENSÃO</name><enabled>TRUE</enabled><duration>5136</duration><rate><timebase>60</timebase><ntsc>TRUE</ntsc></rate><start>59224</start><end>59272</end><in>0</in><out>48</out>
+<file id="file-16"/>
+<sourcetrack><mediatype>audio</mediatype><trackindex>1</trackindex></sourcetrack>
+</clipitem>
+<enabled>TRUE</enabled><locked>FALSE</locked><outputchannelindex>1</outputchannelindex></track>
+</audio></media>
+<marker><comment></comment><name>COMEÇO DE VÍDEO</name><in>0</in><out>-1</out></marker>
+<marker><comment></comment><name>TRISTE</name><in>17861</in><out>-1</out></marker>
+<marker><comment></comment><name>MEDO</name><in>34105</in><out>-1</out></marker>
+<marker><comment></comment><name>TENSÃO</name><in>53922</in><out>-1</out></marker>
+<marker><comment></comment><name>PADRÃO CALMO</name><in>71919</in><out>-1</out></marker>
+<marker><comment></comment><name>PADRÃO AGITADO</name><in>101224</in><out>-1</out></marker>
+<marker><comment></comment><name>FIM DE VÍDEO</name><in>141056</in><out>-1</out></marker>
+</sequence></xmeml>

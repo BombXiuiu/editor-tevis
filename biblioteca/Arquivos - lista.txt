@@ -1,0 +1,663 @@
+LEIA-ME.txt	410
+COMPETIÇÃO\03 Situações de competição\EFEITOS SONOROS\3 2 1 GO.mp3	94436
+COMPETIÇÃO\03 Situações de competição\EFEITOS SONOROS\Corrida Começando.mp3	117198
+COMPETIÇÃO\03 Situações de competição\EFEITOS SONOROS\Round 1.mp3	68347
+COMPETIÇÃO\03 Situações de competição\EFEITOS SONOROS\Round 2.mp3	45118
+COMPETIÇÃO\03 Situações de competição\EFEITOS SONOROS\Round 3.mp3	68347
+COMPETIÇÃO\03 Situações de competição\MÚSICAS COM COPYRIGHT (Epidemic)\Gossip Talk.mp3	4958180
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Ai Ai Ai Ai Ai Ai Ai Ai.mp3	172284
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Apertando Pelúcia 2.mp3	5332
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Apertando Pelúcia.mp3	28382
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Ba Dum Tss.mp3	51868
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Bamboo Hit.mp3	26930
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Boomberang.mp3	100433
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Caindo.mp3	195549
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Anvil Hit.mp3	91066
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Bash.mp3	30272
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Boing 2.mp3	48936
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Boing 3.mp3	42166
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Boing.mp3	75353
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Bonk.mp3	52676
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Clank.mp3	57579
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Freiando.mp3	53251
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Mordida.mp3	97939
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Ricochet.mp3	54347
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Slip.mp3	16382
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Cartoon Tapa.mp3	40050
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Chicote.mp3	74118
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Freio.mp3	27326
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Grito Caindo Meme.mp3	70894
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Mario Pulando 2.mp3	8150
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Mario Pulando.mp3	6494
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Minecraft Comendo.mp3	143500
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Minecraft Dano Queda.mp3	34830
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Mordida.mp3	97939
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Ossos Quebrando.mp3	31212
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Poing.mp3	6254
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Punch.mp3	15590
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Risadas Background.mp3	1106702
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\ROBLOX Boing.mp3	26880
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Soco 1.mp3	25382
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Soco 2.mp3	5227
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Soco 3.mp3	11893
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Soco Anime.mp3	16485
+COMÉDIA\01 Momento engraçado\EFEITOS SONOROS\Tunk.mp3	80347
+COMÉDIA\02 Momento de vergonha\EFEITOS SONOROS\Buzina De Palhaço.mp3	40416
+COMÉDIA\02 Momento de vergonha\EFEITOS SONOROS\Grilos.mp3	75758
+COMÉDIA\02 Momento de vergonha\EFEITOS SONOROS\Pessoa Sozinha Apluadindo.mp3	82106
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Cartoon Esticando.mp3	237253
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Cartoon Ganso.mp3	215972
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Cartoon Multi Wiggly.mp3	64677
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Cartoon Tampa Torneira.mp3	84584
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\CAVALO.mp3	38822
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Galinha.mp3	172398
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Glitch.mp3	10910
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Golfinho.mp3	77056
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Macaco.mp3	31278
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Minecraft Porta.mp3	31670
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Música Chaves.mp3	157816
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Pato Quack.mp3	76474
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Peido.mp3	8884
+COMÉDIA\03 Momento absurdo\EFEITOS SONOROS\Sirene Ré.mp3	425410
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Bob Esponja Andando.mp3	290606
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\DJ Stop.mp3	25118
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Dormindo MiMiMiMiMiMi.mp3	184042
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Gota.mp3	21882
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Grilos.mp3	75758
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Lula Molusco Andando.mp3	231518
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Momento Estranho.mp3	40717
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Pausa Estranha.mp3	67754
+COMÉDIA\04 Momento de silêncio constrangedor\EFEITOS SONOROS\Tutututu.mp3	249910
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\Hehe Boy.mp3	46945
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\Piscando.mp3	66004
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\Risadinha.mp3	40034
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\RIZZ.mp3	161054
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\Sarcasmo.mp3	50708
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\Som de Beijo.mp3	56561
+COMÉDIA\05 Momento de duplo sentido\EFEITOS SONOROS\The Rock.mp3	59490
+EFEITOS SONOROS\3 2 1 GO.mp3	94436
+EFEITOS SONOROS\Among Us Warn.mp3	75961
+EFEITOS SONOROS\Anime Wow.mp3	97743
+EFEITOS SONOROS\Awnnnnnnnn.mp3	37608
+EFEITOS SONOROS\Bell Drum Dull.wav	567860
+EFEITOS SONOROS\Bob Esponja Disgusting.mp3	54441
+EFEITOS SONOROS\Bob Esponja Dramatic.mp3	126975
+EFEITOS SONOROS\Bob esponja triste.mp3	57818
+EFEITOS SONOROS\Bolhas.mp3	86416
+EFEITOS SONOROS\Boo Womp.mp3	33408
+EFEITOS SONOROS\Brilho Mágico.mp3	67635
+EFEITOS SONOROS\Caminhão.mp3	218119
+EFEITOS SONOROS\Carro Buzinando.mp3	77693
+EFEITOS SONOROS\Cartoon Anvil Hit.mp3	91066
+EFEITOS SONOROS\Cartoon Correndo 2.mp3	65412
+EFEITOS SONOROS\Cartoon Correndo.mp3	74327
+EFEITOS SONOROS\Cartoon Pluck.mp3	47371
+EFEITOS SONOROS\Cartoon Pop.mp3	32761
+EFEITOS SONOROS\Chicote.mp3	74118
+EFEITOS SONOROS\Church Bell Ring 3.mp3	256320
+EFEITOS SONOROS\Correto 1.mp3	24316
+EFEITOS SONOROS\Correto 2.mp3	43834
+EFEITOS SONOROS\Correto.wav	38688
+EFEITOS SONOROS\CâmeraFlash.mp3	28296
+EFEITOS SONOROS\Céu.wav	3153694
+EFEITOS SONOROS\Dedo Estralando.mp3	147679
+EFEITOS SONOROS\Dente Tremendo.mp3	162419
+EFEITOS SONOROS\Dinheiro Caixa.mp3	48926
+EFEITOS SONOROS\Efeitos Sonoros de Suspense - MAIS USADOS - 320.MP3	348511
+EFEITOS SONOROS\Fogo.mp3	1736760
+EFEITOS SONOROS\Grilos.mp3	75758
+EFEITOS SONOROS\Impacto.mp3	159847
+EFEITOS SONOROS\Lego Break.mp3	34975
+EFEITOS SONOROS\MagicMoFlare.mp3	87804
+EFEITOS SONOROS\Melodia Triste.mp3	127046
+EFEITOS SONOROS\Minecraft Morrendo.mp3	26889
+EFEITOS SONOROS\Minecraft Porta.mp3	31670
+EFEITOS SONOROS\Minecraft Som Caverna.mp3	102094
+EFEITOS SONOROS\Minecraft XP.mp3	99350
+EFEITOS SONOROS\minecraft_click.mp3	14556
+EFEITOS SONOROS\Mouse Click.mp3	24400
+EFEITOS SONOROS\Música Triste.mp3	132835
+EFEITOS SONOROS\POP.mp3	13691
+EFEITOS SONOROS\Relógio.mp3	2401643
+EFEITOS SONOROS\Resposta Errada.mp3	44553
+EFEITOS SONOROS\Ring.mp3	67132
+EFEITOS SONOROS\risadadomau.mp3	216401
+EFEITOS SONOROS\Risadas Background.mp3	1106702
+EFEITOS SONOROS\Sad Piano.mp3	164830
+EFEITOS SONOROS\Splash.mp3	23102
+EFEITOS SONOROS\Stone Sliding.mp3	252666
+EFEITOS SONOROS\surpresapessoas.mp3	62801
+EFEITOS SONOROS\Suspense 1.mp3	68174
+EFEITOS SONOROS\Suspense 2.mp3	52331
+EFEITOS SONOROS\Suspense 3.mp3	43545
+EFEITOS SONOROS\Suspense 6.mp3	36448
+EFEITOS SONOROS\suspenseshorts.mp3	102507
+EFEITOS SONOROS\Swoosh 01.wav	89834
+EFEITOS SONOROS\Swoosh 02.mp3	42170
+EFEITOS SONOROS\Swoosh 03.mp3	10718
+EFEITOS SONOROS\The Rock.mp3	59490
+EFEITOS SONOROS\Tiro 2.mp3	54499
+EFEITOS SONOROS\Tiro.mp3	26050
+EFEITOS SONOROS\Tutututu.mp3	249910
+EFEITOS SONOROS\Vitória 02.mp3	9120
+EFEITOS SONOROS\Vitória Cartoon.mp3	32726
+EFEITOS SONOROS\Vitória2.mp3	119124
+EFEITOS SONOROS\Warning.mp3	6657
+EFEITOS SONOROS\Windows Error.mp3	26078
+EFEITOS SONOROS\Zelda Suspense.mp3	91139
+EMOÇÃO\01 Momento feliz\EFEITOS SONOROS\Awnnnnnnnn.mp3	37608
+EMOÇÃO\01 Momento feliz\EFEITOS SONOROS\Crianças Felizes.mp3	87558
+EMOÇÃO\01 Momento feliz\EFEITOS SONOROS\Céu.wav	3153694
+EMOÇÃO\01 Momento feliz\EFEITOS SONOROS\Gato Meow.mp3	31850
+EMOÇÃO\01 Momento feliz\EFEITOS SONOROS\SMB Yoshi.mp3	65775
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Bebê Chorando.mp3	242316
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Bob Esponja Triste.mp3	57818
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Melodia Triste.mp3	127046
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Pé De Pano Chorando.mp3	250915
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Sad Piano.mp3	164830
+EMOÇÃO\02 Momento triste\EFEITOS SONOROS\Violin.mp3	66947
+EMOÇÃO\03 Momento de raiva\EFEITOS SONOROS\Clash Royale Bravo.mp3	81540
+EMOÇÃO\03 Momento de raiva\EFEITOS SONOROS\gatobrigando.mp3	48172
+EMOÇÃO\03 Momento de raiva\EFEITOS SONOROS\Triggered.mp3	206824
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Dente Tremendo.mp3	162419
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Evil Rindo.mp3	262824
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Minecraft Som Caverna.mp3	102094
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Minecraft Zombie.mp3	47774
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\risadadomau.mp3	216401
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Super Mario 64 Bowser Rindo.mp3	81639
+EMOÇÃO\04 Momento de medo\EFEITOS SONOROS\Trovão.mp3	80803
+EMOÇÃO\04 Momento de medo\MÚSICAS SEM COPYRIGHT (YouTube)\Apprehensive at Best.mp3	4114845
+EMOÇÃO\05 Momento de susto\EFEITOS SONOROS\AAAAAHHHHHHHHHHHH.mp3	112358
+EMOÇÃO\05 Momento de susto\EFEITOS SONOROS\Among Us Matando.mp3	25874
+EMOÇÃO\05 Momento de susto\EFEITOS SONOROS\Faca Cortando.wav	1195998
+EMOÇÃO\05 Momento de susto\EFEITOS SONOROS\Minecraft TNT Explosão.mp3	152374
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Among Us Warn.mp3	75961
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Bob Esponja Dramatic.mp3	126975
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Coração Batendo.mp3	444852
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Efeitos Sonoros de Suspense - MAIS USADOS - 320.MP3	348511
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Emergencia.mp3	63878
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Relógio.mp3	2401643
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Suspense 1.mp3	68174
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Suspense 2.mp3	52331
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Suspense 3.mp3	43545
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Suspense 6.mp3	36448
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\suspenseshorts.mp3	102507
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Warning.mp3	6657
+EMOÇÃO\06 Momento de tensão\EFEITOS SONOROS\Zelda Suspense.mp3	91139
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_A Journalist's Dream - Out To The World.mp3	10116299
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Ambushed - Dream Cave.mp3	5351848
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Approach Angle - Isaac Larson.mp3	4633991
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Before Darkness - Phoenix Tail.mp3	3847944
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Behind the Nightmare - Kikoru.mp3	4535969
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Black Rain - Max Anson.mp3	4208287
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Break Free - Fabien Tell.mp3	4019927
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Car Trouble - Trevor Kowalski.mp3	6547278
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Chills - Wendel Scherer.mp3	4245782
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Claustrophobia - Lennon Hutton.mp3	6529974
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Collapsing from Within - Experia.mp3	4724312
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Cornfield Hunt - Arylide Fields.mp3	4267896
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Covert Affairs - Christoffer Moe Ditlevsen.mp3	8872814
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Criminal Behavior - Experia.mp3	4804090
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Dark Mind - Wendel Scherer.mp3	4498509
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Dark Utopia - FormantX.mp3	3533687
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Dense Burden - Trailer Worx.mp3	2426691
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Desert Hurricanes - Christian Andersen.mp3	4590770
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Enemy Lines - Jon Bjork.mp3	2398785
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Everything We Ever Had - Gerard Franklin.mp3	6145601
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Fall Afoul - Jon Sumner.mp3	4608045
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Fear of the Dark - Etienne Roussel.mp3	4582110
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Final Brigade - Max Anson (1).mp3	4693569
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Flight Towards Destiny - Max Anson.mp3	3821980
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Gamma Rise - Soara.mp3	5029901
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Grounds Controlled - Jon Sumner.mp3	4563850
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Impulse - Hampus Naeselius.mp3	9848155
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Inverted - Hampus Naeselius.mp3	7464986
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Leave It All Here - Fabien Tell.mp3	4145816
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Marines - Jon Bjork.mp3	2398793
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Part Machine Part Human - Experia.mp3	4772386
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Patapsco River - Bonnie Grace.mp3	4309195
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Playing With Thunder - Max Anson.mp3	4857900
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Seek and Destroy - Deskant.mp3	3574040
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Shark Waters - Experia.mp3	4821369
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Sinking Fast - Sage Oursler.mp3	4662821
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Stop Wasting Time - Alan Carlson-Green.mp3	5168298
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Sudden Escape - Brightarm Orchestra.mp3	4151618
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Sunstorms - Alan Carlson-Green.mp3	4807921
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Synthesis Malfunction - Oh the City (1).mp3	6473280
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Flood - Alec Slayne.mp3	4104488
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Last Retreat - Jon Bjork.mp3	4345713
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Raid - Jon Sumner.mp3	4074711
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Slasher - Lennon Hutton.mp3	6686606
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_They Say I'm Mad - Mary Riddle.mp3	5132732
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Thriller Mind Games - Adam Friesendorff.mp3	4897319
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Trapped in a Maze - Philip Ayers (1).mp3	4960735
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Trapped in a Maze - Philip Ayers.mp3	4960735
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Trapped in Confusion - Eludent.mp3	4443722
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_We Must Be Prepared - Brightarm Orchestra.mp3	4544656
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Weapon of Choice - Fabien Tell (1).mp3	4530202
+EMOÇÃO\06 Momento de tensão\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Weapon of Choice - Fabien Tell.mp3	4530202
+EMOÇÃO\06 Momento de tensão\MÚSICAS SEM COPYRIGHT (YouTube)\In the Hall of the Mountain King - Background Music (HD).mp3	6144108
+EMOÇÃO\06 Momento de tensão\MÚSICAS SEM COPYRIGHT (YouTube)\Patrick Patrikios Forget Me Not.mp3	7832592
+EMOÇÃO\07 Momento de surpresa\EFEITOS SONOROS\Anime Wow.mp3	97743
+EMOÇÃO\07 Momento de surpresa\EFEITOS SONOROS\Bob Esponja Dramatic.mp3	126975
+EMOÇÃO\07 Momento de surpresa\EFEITOS SONOROS\BUUOOOM.mp3	10817
+EMOÇÃO\07 Momento de surpresa\EFEITOS SONOROS\Cartoon Ahooga.mp3	52596
+EMOÇÃO\07 Momento de surpresa\EFEITOS SONOROS\surpresapessoas.mp3	62801
+EMOÇÃO\08 Momento de empolgação\EFEITOS SONOROS\Dj 2.mp3	9691
+EMOÇÃO\08 Momento de empolgação\EFEITOS SONOROS\Irra Cowboy.mp3	68258
+EMOÇÃO\08 Momento de empolgação\EFEITOS SONOROS\Uhul.mp3	38592
+EMOÇÃO\08 Momento de empolgação\EFEITOS SONOROS\YEAH.mp3	41944
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Boldra's Castle - Dragon Tamer.mp3	5799644
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Deactivator - Hampus Naeselius.mp3	6733708
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Destination Unknown - Experia.mp3	4361079
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Destiny Rising - FormantX.mp3	5957239
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Dignity and Honor - Jon Bjork.mp3	2398803
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Downtown Sewer Chase - Jon Bjork.mp3	1200489
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_For Dear Life - Bonnie Grace.mp3	5261512
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Get_Up_on_That_Horse_-_spring_gang.mp3	7565913
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Grandous Introduction - Henrik Eigert.mp3	4567697
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Highest Gear - Brightarm Orchestra.mp3	3837382
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Nothing Can Conquer Us Now - Christian Andersen.mp3	4290960
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_On the Brink - Bonnie Grace.mp3	4789660
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Run and Hide - Philip Ayers.mp3	4988601
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Shots Fired - Phoenix Tail.mp3	5326844
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Step Up Your Game - Trailer Worx (1).mp3	2403637
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Step Up Your Game - Trailer Worx.mp3	2403637
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Great War - Jon Bjork.mp3	6166727
+EMOÇÃO\08 Momento de empolgação\MÚSICAS COM COPYRIGHT (Epidemic)\ES_We Can Rest Later - Trailer Worx.mp3	2429566
+EMOÇÃO\09 Momento calmo\EFEITOS SONOROS\Sonhando 2.mp3	155538
+EMOÇÃO\10 Momento de nojo\EFEITOS SONOROS\Bob Esponja Disgusting.mp3	54441
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Bamboo Hit.mp3	26930
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Batman Transição.wav	142918
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Campainha Ding Dong.mp3	61394
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Cartoon Pluck.mp3	47371
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Chicote.mp3	74118
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Dedo Estralando.mp3	147679
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Descendo o Tubo Mario.mp3	36251
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Galo Cantando.mp3	455715
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Minecraft Porta.mp3	31670
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Ring.mp3	67132
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\som-de-sino-2.mp3	41519
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\suspenseshorts.mp3	102507
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Teleport.mp3	40814
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Tutututu.mp3	249910
+ESTRUTURA DO VÍDEO\01 Momento de troca de assunto\EFEITOS SONOROS\Windows XP Ligando.mp3	124090
+ESTRUTURA DO VÍDEO\03 Momento de final de vídeo\EFEITOS SONOROS\Windows XP Desligando.mp3	100894
+FALA\01 Momento de dúvida\EFEITOS SONOROS\Cartoon Head Shake.mp3	38230
+FALA\01 Momento de dúvida\EFEITOS SONOROS\Huh.mp3	14894
+FALA\03 Momento de frase importante\EFEITOS SONOROS\Among Us Falando.mp3	63430
+FALA\03 Momento de frase importante\EFEITOS SONOROS\Death Note 200 QI.mp3	2935805
+FALA\03 Momento de frase importante\EFEITOS SONOROS\Ideia.mp3	47414
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Câmera Foto.mp3	45018
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\CâmeraFlash.mp3	28296
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Digitando.mp3	235670
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Discord Entrando.mp3	21428
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Discord Ligando.mp3	134929
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Discord Notificação.mp3	48351
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Discord Saindo.mp3	27372
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Mensagem iPhone.mp3	62752
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Minecraft Botão.mp3	16440
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\minecraft_click.mp3	14556
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Mouse Click.mp3	24400
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\Video Game Menu Select.mp3	26897
+FALA\04 Momento de mostrar algo na tela\EFEITOS SONOROS\WhatsApp Notificação.mp3	61648
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Brilho Mágico.mp3	67635
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Dinheiro Caixa.mp3	48926
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Gliter.mp3	100450
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Magic Coin.wav	319982
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Minecraft Drop.mp3	13166
+JOGO\01 Momento rico (achou algo valioso)\EFEITOS SONOROS\Moeda SMB.mp3	49456
+JOGO\02 Momento pobre (sem dinheiro)\EFEITOS SONOROS\Ha Ha Ha Seu Pobre.mp3	84544
+JOGO\03 Momento de sorte\EFEITOS SONOROS\Cartoon Magic.mp3	41449
+JOGO\03 Momento de sorte\EFEITOS SONOROS\MagicMoFlare.mp3	87804
+JOGO\03 Momento de sorte\EFEITOS SONOROS\Mario Crescendo.mp3	17452
+JOGO\03 Momento de sorte\EFEITOS SONOROS\Minecraft Bebendo Poção.mp3	47582
+JOGO\03 Momento de sorte\EFEITOS SONOROS\Pokemon Ball Sound.mp3	56672
+JOGO\03 Momento de sorte\EFEITOS SONOROS\Som da Roleta do Silvio.mp3	240463
+JOGO\04 Momento de azar\EFEITOS SONOROS\Internet  Falhando.mp3	200244
+JOGO\04 Momento de azar\EFEITOS SONOROS\Minecraft Espada Quebrando.mp3	13502
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Cartoon Confetti.mp3	49157
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Confetti.wav	87368
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Missão Completa.mp3	64505
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Multidão Aplaudindo.mp3	298378
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Victory.mp3	75790
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Vitória 02.mp3	9120
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Vitória Cartoon.mp3	32726
+JOGO\05 Momento de vitória\EFEITOS SONOROS\VItória.mp3	182618
+JOGO\05 Momento de vitória\EFEITOS SONOROS\Vitória2.mp3	119124
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Bob esponja triste.mp3	57818
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Boo Womp.mp3	33408
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Cartoon Slide Down.mp3	39391
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Fail.wav	356846
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Fortnite Death.mp3	49636
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Mario Death.mp3	49875
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Minecraft Morrendo.mp3	26889
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\morteengraçada.mp3	48172
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\PacMan Morrendo.mp3	55081
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\ROBLOX Death UH!.mp3	75175
+JOGO\06 Momento de derrota (fail)\EFEITOS SONOROS\Triste Trompete.mp3	61580
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Acertou.mp3	170246
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Cartoon Slide Up.mp3	28928
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Correto 1.mp3	24316
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Correto 2.mp3	43834
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Correto.wav	38688
+JOGO\07 Momento de acerto\EFEITOS SONOROS\Minecraft XP.mp3	99350
+JOGO\07 Momento de acerto\EFEITOS SONOROS\SMB Break Block.mp3	58235
+JOGO\08 Momento de erro\EFEITOS SONOROS\Banido.mp3	41868
+JOGO\08 Momento de erro\EFEITOS SONOROS\Errado.mp3	16512
+JOGO\08 Momento de erro\EFEITOS SONOROS\Lego Break.mp3	34975
+JOGO\08 Momento de erro\EFEITOS SONOROS\Minecraft Poção Quebrando.mp3	86191
+JOGO\08 Momento de erro\EFEITOS SONOROS\Minecraft Vidro Quebrando.mp3	31412
+JOGO\08 Momento de erro\EFEITOS SONOROS\Resposta Errada.mp3	44553
+JOGO\08 Momento de erro\EFEITOS SONOROS\Windows Error.mp3	26078
+JOGO\08 Momento de erro\EFEITOS SONOROS\Windows Mouse Descontectando.mp3	43200
+JOGO\09 Momento de desafio\EFEITOS SONOROS\3 2 1 GO.mp3	94436
+JOGO\09 Momento de desafio\EFEITOS SONOROS\Arma Carregando 2.mp3	63908
+JOGO\09 Momento de desafio\EFEITOS SONOROS\Arma Carregando.mp3	66734
+JOGO\09 Momento de desafio\EFEITOS SONOROS\Carro Ligando.mp3	199781
+JOGO\09 Momento de desafio\EFEITOS SONOROS\Ring.mp3	67132
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_All Men on Deck - Bonnie Grace.mp3	4977074
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Ascendancy - Jon Sumner.mp3	3571435
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Believed or Perceived - Experia (1).mp3	3728211
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Camp Crossing - Anthony Earls.mp3	5347034
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Cinematic Quest - Dream Cave.mp3	4954010
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Clean Slate - Isaac Larson (1).mp3	3665051
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Clean Slate - Isaac Larson.mp3	3665051
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Cutting Corners - Jon Sumner.mp3	3622215
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Dignity and Honor - Jon Bjork.mp3	2398803
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Epic Voyage - Dream Cave.mp3	5325900
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Flight From Fort Knox - Dream Cave.mp3	5090472
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_For the Unsung Heroes - Edward Karl Hanson.mp3	4402428
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Kitchen Heat - Isaac Larson.mp3	3822874
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Light-Footed - Bonnie Grace (3).mp3	3996938
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Lord of Dance - Adriel Fair.mp3	4883855
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Marching On - Jon Bjork.mp3	5308583
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_New Leads - Isaac Larson.mp3	4154982
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Outguard - Jon Sumner.mp3	4143900
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Preparing the Machinery - Jon Bjork.mp3	4623427
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Rising Water - Jon Bjork.mp3	1372494
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Standard Error - Jon Sumner.mp3	3892920
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Step Up Your Game - Trailer Worx (1).mp3	2403637
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Succussation - Jon Sumner.mp3	3996630
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Tournament - Bonnie Grace.mp3	5051068
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_The Triad - Dream Cave (1).mp3	3676804
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Thrill of the Chase - Dream Cave.mp3	5242302
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Together We Stand - Bonnie Grace.mp3	5202899
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Trails of Legends - Bonnie Grace.mp3	5713169
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Try to Catch Me - Bonnie Grace.mp3	5254793
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Underworld - Dream Cave.mp3	5128880
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Urban Cure - Anthony Earls (1).mp3	4192095
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_Urban Cure - Anthony Earls.mp3	4192095
+JOGO\09 Momento de desafio\MÚSICAS COM COPYRIGHT (Epidemic)\ES_We Are Heroes - Bonnie Grace.mp3	4374550
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Carro Formula 1.mp3	217454
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Cartoon Correndo 2.mp3	65412
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Cartoon Correndo.mp3	74327
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Cavalo Correndo.mp3	209952
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Dejavu.mp3	109074
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\Sirene da Pólicia Militar.mp3	134022
+JOGO\10 Momento de perseguição\EFEITOS SONOROS\WakaWakaWaka Pacman.mp3	67238
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Among Us Suspeito 2.mp3	88440
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Among Us Suspeito.mp3	86294
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Batendo Na Porta.mp3	144148
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Minecraft Passos 2.mp3	113778
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Minecraft Som de Passos.mp3	46323
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Zelda Suspense.mp3	91139
+JOGO\11 Momento de mistério (segredo)\EFEITOS SONOROS\Área 51.mp3	303492
+JOGO\12 Momento de revelação\EFEITOS SONOROS\Bass Drop 4 TIRO.mp3	30176
+JOGO\12 Momento de revelação\EFEITOS SONOROS\Stone Sliding.mp3	252666
+JOGO\12 Momento de revelação\EFEITOS SONOROS\Tambores.mp3	117134
+MÚSICA GERAL\YOUTUBE\PADRÃO AGITADA\Jazz In Paris [_biYHnOtF0g].mp3	1689915
+MÚSICA GERAL\YOUTUBE\PADRÃO CALMA\Fluffing a Duck [6hBDh3dRvLc].mp3	1145439
+MÚSICA GERAL\YOUTUBE\PADRÃO CALMA\Hidden Agenda [IFNerD315hU].mp3	2097725
+MÚSICA GERAL\YOUTUBE\PADRÃO CALMA\Marty Gots a Plan [RhRNWAbeBpE].mp3	2830504
+MÚSICA GERAL\YOUTUBE\PADRÃO CALMA\Sneaky Snooper (Jason Shaw) - Background Music (HD) [lAX8c9p9bHI].mp3	597386
+PRESET DE MÚSICA\Preset Músicas.prproj	150294
+PRESET DE MÚSICA\Preset Músicas.xml	63303
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\Dover Quartet - The Four Seasons Summer 3 Presto Vivaldi.mp3	6198255
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Boldra's Castle - Dragon Tamer.mp3	5799644
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Deactivator - Hampus Naeselius.mp3	6733708
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Destination Unknown - Experia.mp3	4361079
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Destiny Rising - FormantX.mp3	5957239
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Dignity and Honor - Jon Bjork.mp3	2398803
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Downtown Sewer Chase - Jon Bjork.mp3	1200489
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_For Dear Life - Bonnie Grace.mp3	5261512
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Get_Up_on_That_Horse_-_spring_gang.mp3	7565913
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Grandous Introduction - Henrik Eigert.mp3	4567697
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Highest Gear - Brightarm Orchestra.mp3	3837382
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Nothing Can Conquer Us Now - Christian Andersen.mp3	4290960
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_On the Brink - Bonnie Grace.mp3	4789660
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Run and Hide - Philip Ayers.mp3	4988601
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Shots Fired - Phoenix Tail.mp3	5326844
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Step Up Your Game - Trailer Worx (1).mp3	2403637
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_Step Up Your Game - Trailer Worx.mp3	2403637
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_The Great War - Jon Bjork.mp3	6166727
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\rapida ação\ES_We Can Rest Later - Trailer Worx.mp3	2429566
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_A Journalist's Dream - Out To The World.mp3	10116299
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Ambushed - Dream Cave.mp3	5351848
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Approach Angle - Isaac Larson.mp3	4633991
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Before Darkness - Phoenix Tail.mp3	3847944
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Behind the Nightmare - Kikoru.mp3	4535969
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Black Rain - Max Anson.mp3	4208287
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Break Free - Fabien Tell.mp3	4019927
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Car Trouble - Trevor Kowalski.mp3	6547278
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Chills - Wendel Scherer.mp3	4245782
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Claustrophobia - Lennon Hutton.mp3	6529974
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Collapsing from Within - Experia.mp3	4724312
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Cornfield Hunt - Arylide Fields.mp3	4267896
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Covert Affairs - Christoffer Moe Ditlevsen.mp3	8872814
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Criminal Behavior - Experia.mp3	4804090
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Dark Mind - Wendel Scherer.mp3	4498509
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Dark Utopia - FormantX.mp3	3533687
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Dense Burden - Trailer Worx.mp3	2426691
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Desert Hurricanes - Christian Andersen.mp3	4590770
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Enemy Lines - Jon Bjork.mp3	2398785
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Everything We Ever Had - Gerard Franklin.mp3	6145601
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Fall Afoul - Jon Sumner.mp3	4608045
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Fear of the Dark - Etienne Roussel.mp3	4582110
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Final Brigade - Max Anson (1).mp3	4693569
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Flight Towards Destiny - Max Anson.mp3	3821980
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Gamma Rise - Soara.mp3	5029901
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Grounds Controlled - Jon Sumner.mp3	4563850
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Impulse - Hampus Naeselius.mp3	9848155
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Inverted - Hampus Naeselius.mp3	7464986
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Leave It All Here - Fabien Tell.mp3	4145816
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Marines - Jon Bjork.mp3	2398793
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Part Machine Part Human - Experia.mp3	4772386
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Patapsco River - Bonnie Grace.mp3	4309195
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Playing With Thunder - Max Anson.mp3	4857900
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Seek and Destroy - Deskant.mp3	3574040
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Shark Waters - Experia.mp3	4821369
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Sinking Fast - Sage Oursler.mp3	4662821
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Stop Wasting Time - Alan Carlson-Green.mp3	5168298
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Sudden Escape - Brightarm Orchestra.mp3	4151618
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Sunstorms - Alan Carlson-Green.mp3	4807921
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Synthesis Malfunction - Oh the City (1).mp3	6473280
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_The Flood - Alec Slayne.mp3	4104488
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_The Last Retreat - Jon Bjork.mp3	4345713
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_The Raid - Jon Sumner.mp3	4074711
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_The Slasher - Lennon Hutton.mp3	6686606
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_They Say I'm Mad - Mary Riddle.mp3	5132732
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Thriller Mind Games - Adam Friesendorff.mp3	4897319
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Trapped in a Maze - Philip Ayers (1).mp3	4960735
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Trapped in a Maze - Philip Ayers.mp3	4960735
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Trapped in Confusion - Eludent.mp3	4443722
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_We Must Be Prepared - Brightarm Orchestra.mp3	4544656
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Weapon of Choice - Fabien Tell (1).mp3	4530202
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\suspense\ES_Weapon of Choice - Fabien Tell.mp3	4530202
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_All Men on Deck - Bonnie Grace.mp3	4977074
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Ascendancy - Jon Sumner.mp3	3571435
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Believed or Perceived - Experia (1).mp3	3728211
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Camp Crossing - Anthony Earls.mp3	5347034
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Cinematic Quest - Dream Cave.mp3	4954010
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Clean Slate - Isaac Larson (1).mp3	3665051
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Clean Slate - Isaac Larson.mp3	3665051
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Cutting Corners - Jon Sumner.mp3	3622215
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Dignity and Honor - Jon Bjork.mp3	2398803
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Epic Voyage - Dream Cave.mp3	5325900
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Flight From Fort Knox - Dream Cave.mp3	5090472
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_For the Unsung Heroes - Edward Karl Hanson.mp3	4402428
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Kitchen Heat - Isaac Larson.mp3	3822874
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Light-Footed - Bonnie Grace (3).mp3	3996938
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Lord of Dance - Adriel Fair.mp3	4883855
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Marching On - Jon Bjork.mp3	5308583
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_New Leads - Isaac Larson.mp3	4154982
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Outguard - Jon Sumner.mp3	4143900
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Preparing the Machinery - Jon Bjork.mp3	4623427
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Rising Water - Jon Bjork.mp3	1372494
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Standard Error - Jon Sumner.mp3	3892920
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Step Up Your Game - Trailer Worx (1).mp3	2403637
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Succussation - Jon Sumner.mp3	3996630
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_The Tournament - Bonnie Grace.mp3	5051068
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_The Triad - Dream Cave (1).mp3	3676804
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Thrill of the Chase - Dream Cave.mp3	5242302
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Together We Stand - Bonnie Grace.mp3	5202899
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Trails of Legends - Bonnie Grace.mp3	5713169
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Try to Catch Me - Bonnie Grace.mp3	5254793
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Underworld - Dream Cave.mp3	5128880
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Urban Cure - Anthony Earls (1).mp3	4192095
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_Urban Cure - Anthony Earls.mp3	4192095
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\ES_We Are Heroes - Bonnie Grace.mp3	4374550
+PRESET DE MÚSICA\MÍDIAS\Desktop\msc pro tevis\msc pro tevis\épica\The_Driving_Force_-_Jingle_Punks.mp3	1393633
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\letradas\Who's Ready for Tomorrow - 128.mp3	1859846
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\Apple dog meme IA compilation - 128.mp3	3550073
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\bbno$ - check (official music video) - 128.mp3	2013237
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\Beanie - Piano Version - 128.mp3	1377103
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\D$ Luqi - sublime nostalgia (Official Visualizer) - 128.mp3	3528339
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\DARK FODASSE - 128.mp3	2595454
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\Joji - PIXELATED KISSES - 128.mp3	1768266
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\MARKING TIME, WAITING FOR DEATH - 128.mp3	2628473
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\meme, goofy\Song of Healing Reversed - 128.MP3	1312742
+PRESET DE MÚSICA\MÍDIAS\Desktop\musica do thiago\ritmo, ambiente, incaixavel, buildup\Cult of the Lamb Woolhaven - The Executioner Battle Theme OST - 128.mp3	5909035
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\COMEÇO DE VÍDEO\Sonic Mania OST - Mirage Saloon.mp3	4335758
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\COMEÇO DE VÍDEO\Sonic The Hedgehog OST - Green Hill Zone.mp3	2848741
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\COMEÇO DE VÍDEO\Undertale - Megalovania.mp3	4694654
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\COMEÇO DE VÍDEO\Undertale OST - Death by Glamour.mp3	4107710
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\COMEÇO DE VÍDEO\Undertale OST - Spider Dance.mp3	5083334
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\FINAL DE VÍDEO\Fairy Spring The Legend of Zelda The Wind Waker HD Music Extended HD [GaHDfAOOMug].mp3	15748144
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MEDO\Apprehensive at Best.mp3	4114845
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Conker_s Bad Fur Day Windy & Co..mp3	8608845
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Ending Theme - Super Mario World.mp3	5051216
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Jazz In Paris [_biYHnOtF0g].mp3	1689915
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Lost Woods - The Legend of Zelda_ Ocarina of Time OST [V9so9y-8Dgk].mp3	1312978
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Lynn Music Boulangerie - Background Music (HD) [1qAcxy8whyE].mp3	1467811
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Monkeys Spinning Monkeys.mp3	2041154
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Música de Elevador - [Efeitos Sonoros Nerzinho].mp3	309986
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Shop - The Legend of Zelda Ocarina of Time.mp3	2650536
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\The Legend of Zelda The Wind Waker - Outset Island [Remix].mp3	2085359
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Under_the_Marquee.mp3	3089064
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO AGITADA\Wii Shop Channel Main Theme.mp3	3063998
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\MÚSICA PADRÃO CALMA\Funny Quirky Comedy (Free Download Background Music).mp3	6218356
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\TENSÃO\Dream Speedrun.mp3	9095750
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\TENSÃO\Ghostpocalypse (Action Music) - Background Music (HD).mp3	4459385
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\TENSÃO\In the Hall of the Mountain King - Background Music (HD).mp3	6144108
+PRESET DE MÚSICA\MÍDIAS\Desktop\TEVIS EDIÇÃO\MÚSICAS\TRISTE\Música Triste.mp3	132835
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\FINAL DE VÍDEO\Fairy Spring The Legend of Zelda The Wind Waker HD Music Extended HD [GaHDfAOOMug].mp3	15748144
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\FINAL DE VÍDEO\Undertale - Asgore.mp3	5372894
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\FINAL DE VÍDEO\Undertale OST - Fallen Down.mp3	2413436
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MEDO\Gohma Appears - The Legend of Zelda The Wind Waker HD [OST].mp3	421172
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Fluffing a Duck [6hBDh3dRvLc].mp3	1145439
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Funny Quirky Comedy (Free Download Background Music).mp3	6218356
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Grandpa_s House - The Legend of Zelda The Wind Waker.mp3	923098
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Hidden Agenda [IFNerD315hU].mp3	2097725
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Marty Gots a Plan [RhRNWAbeBpE].mp3	2830504
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Nangoku Kaze desu ga, Nani ka.mp3	1397579
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Path to Follow – Jingle Punks (No Copyright Music) [CEek1N4wSHA].mp3	1189450
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Scheming Weasel Faster (Kevin Macleod) - Background Music (HD) [Xi69bI9vKDg].mp3	1446955
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Sneaky Adventure [2SppruC0G5k].mp3	1235238
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Sneaky Snooper (Jason Shaw) - Background Music (HD) [lAX8c9p9bHI].mp3	597386
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\SpongeBob SquarePants Production Music - Tomfoolery.mp3	3040790
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\The Legend of Zelda Ocarina of Time OST - House.mp3	731018
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\MÚSICA PADRÃO CALMA\Undertale OST - Sans.mp3	1303982
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\TENSÃO\Gossip Talk.mp3	4958180
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\TENSÃO\In the Hall of the Mountain King - Background Music (HD).mp3	6144108
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\TENSÃO\Mick Gordon - The Only Thing They Fear Is You (DOOM Eternal OST).mp3	12908806
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\TENSÃO\NARUTO TENSÃO.mp3	3449799
+PRESET DE MÚSICA\MÍDIAS\MÚSICAS\TENSÃO\Patrick Patrikios Forget Me Not.mp3	7832592
+PRESET DE MÚSICA\MÍDIAS\Users\Public\AppData\Flixmate\Flixmate downloads\068. Death By Glamour (UNDERTALE Soundtrack) - Toby Fox - 320.MP3	2220968
+PRESET DE MÚSICA\MÍDIAS\Users\Public\AppData\Flixmate\Flixmate downloads\MEGALOVANIA - 320.MP3	2496821
+PRESETS DE EFEITOS\PRESETS.prin	355
+PRESETS DE EFEITOS\PRESETS.prproj	127545
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\CORES\branco.png	8608
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\CORES\cena antes (exemplo).png	8609
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\CORES\cena depois (exemplo).png	8611
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\CORES\verde.png	8607
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\CORES\vermelho.png	8606
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\3 2 1 GO.mp3	94436
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Among Us Warn.mp3	75961
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Anime Wow.mp3	97743
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Awnnnnnnnn.mp3	37608
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Banido.mp3	41868
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Bell Drum Dull.wav	567860
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Bob Esponja Disgusting.mp3	54441
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Bob Esponja Dramatic.mp3	126975
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Bob esponja triste.mp3	57818
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Boo Womp.mp3	33408
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Brilho Mágico.mp3	67635
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Cartoon Anvil Hit.mp3	91066
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Cartoon Correndo 2.mp3	65412
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Cartoon Correndo.mp3	74327
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Cartoon Pluck.mp3	47371
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Chicote.mp3	74118
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Church Bell Ring 3.mp3	256320
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Correto 1.mp3	24316
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Correto 2.mp3	43834
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Correto.wav	38688
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\CâmeraFlash.mp3	28296
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Céu.wav	3153694
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Dedo Estralando.mp3	147679
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Dente Tremendo.mp3	162419
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Dinheiro Caixa.mp3	48926
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Discord Entrando.mp3	21428
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Efeitos Sonoros de Suspense - MAIS USADOS - 320.MP3	348511
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Grilos.mp3	75758
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Impacto.mp3	159847
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Lego Break.mp3	34975
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\MagicMoFlare.mp3	87804
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Melodia Triste.mp3	127046
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Minecraft Morrendo.mp3	26889
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Minecraft Porta.mp3	31670
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Minecraft Som Caverna.mp3	102094
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Minecraft XP.mp3	99350
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\minecraft_click.mp3	14556
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Mouse Click.mp3	24400
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Música Triste.mp3	132835
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Relógio.mp3	2401643
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Resposta Errada.mp3	44553
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Ring.mp3	67132
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\risadadomau.mp3	216401
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Risadas Background.mp3	1106702
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Sad Piano.mp3	164830
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Soco 1.mp3	25382
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Stone Sliding.mp3	252666
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\surpresapessoas.mp3	62801
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Suspense 1.mp3	68174
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Suspense 2.mp3	52331
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Suspense 3.mp3	43545
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Suspense 6.mp3	36448
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\suspenseshorts.mp3	102507
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Swoosh 01.wav	89834
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Swoosh 02.mp3	42170
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Swoosh 03.mp3	10718
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\The Rock.mp3	59490
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Tutututu.mp3	249910
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Vitória 02.mp3	9120
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Vitória Cartoon.mp3	32726
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Vitória2.mp3	119124
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Warning.mp3	6657
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Windows Error.mp3	26078
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\EFEITOS SONOROS\Zelda Suspense.mp3	91139
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\GREEN SCREEN E OVERLAY\Anime Speed Line (Green Screen).mp4	10156346
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\GREEN SCREEN E OVERLAY\Green Screen Particle Stars Effects Full HD.mp4	31034055
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\GREEN SCREEN E OVERLAY\Green screen Speed line effect - 720.mp4	2481259
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\GREEN SCREEN E OVERLAY\Transição chroma key.mp4	1355073
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\58bc1dae-6baa-4dc5-9b15-8012e970ec84.jpg	252077
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\ideiapng.png	702217
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\INSCREVA-SE_2.png	38006
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\LIKE_2.png	58461
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\MOUSEPNG.png	42186
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\SETAVERMELHA.png	92947
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\sininho.png	158378
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\IMAGENS\Vignette.png	435705
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\_DE FORA\Desktop\EFEITOS SONOROS\Bob Esponja Dramatic.mp3	126975
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\_DE FORA\Desktop\TEVIS EDIÇÃO\EFEITOS SONOROS\CâmeraFlash.mp3	28296
+PRESETS DE EFEITOS\ARQUIVOS DOS PRESETS\_DE FORA\Downloads\baleia.jpg	447969
